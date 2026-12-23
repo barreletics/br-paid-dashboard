@@ -90,6 +90,46 @@ details.fold>summary{font-size:16px;padding:16px 14px}
 <button id="reload" title="Reload">⟳</button><button id="theme" title="Dark mode">◐</button></div>
 <div class="asof" id="asof">Loading…</div></header>
 <main id="app"></main>
+<!-- Dec 23 Performance Reconciliation & Strategy Focus (static; Zaki-safe: store + platform numbers only) -->
+<section class="card" id="dec23-recon" style="border-width:2px">
+<h2 style="font-size:17px">Dec 23 Performance Reconciliation &amp; Strategy Focus</h2>
+<div class="sub">Nov 1–21 vs Dec 1–21, 2026 (ET). <span class="badge store">store</span> = Store Truth (Shopify) · <span class="badge plat">platform</span> = Platform Claims (Meta / Google). Static review, separate from the live rolling windows above.</div>
+
+<h3 style="font-size:14px;margin:10px 0 4px">1 · Store Truth (Shopify) <span class="badge store">store</span></h3>
+<div class="scroll"><table>
+<tr><th style="text-align:left">Measure</th><th>Nov 1–21</th><th>Dec 1–21</th><th>Change</th></tr>
+<tr><td>Net sales</td><td>$18,118</td><td>$21,080</td><td><span class="chip up">+16.4%</span></td></tr>
+<tr><td>Orders</td><td>193</td><td>246</td><td><span class="chip up">+27.5%</span></td></tr>
+<tr><td>New customers</td><td>147</td><td>210</td><td><span class="chip up">+43%</span></td></tr>
+<tr><td>Returning customers</td><td>43</td><td>33</td><td><span class="chip nt">−10</span></td></tr>
+<tr><td>Human website conversion (excl. bots)</td><td>1.65%</td><td>2.67%</td><td><span class="chip up">▲</span></td></tr>
+<tr><td>Total ad spend across channels</td><td>~$7,740</td><td>~$7,740</td><td><span class="chip nt">essentially flat</span></td></tr>
+<tr><td>Blended ad spend per store order</td><td>$40.11</td><td>$31.44</td><td><span class="chip up">▼</span></td></tr>
+<tr><td>2+ pair share of orders</td><td>30.2%</td><td>18.0%</td><td><span class="chip dn">▼</span></td></tr>
+</table></div>
+<div class="tl" style="margin-top:6px">Dec 1–21 order mix: 196 one-pair · 32 two-pair · 11 three-or-more.</div>
+<div class="tl" style="margin-top:4px"><b>Verified refund return rate</b> (Nov 1–Dec 21, 498 live DTC orders): <b>~2.6% of orders</b>, vs 6.16% raw financial reversals, which included cancelled test orders and $0 size exchanges.</div>
+
+<h3 style="font-size:14px;margin:14px 0 4px">2 · Google Ads — Brand vs Nonbrand</h3>
+<ul style="margin:0;padding-left:18px;line-height:1.55">
+<li><span class="badge store">store</span> Shopify-attributed Paid Google ROAS improved <b>1.32× → 1.73×</b> (33 → 79 orders; $3,097 → $6,835 net sales), even while <span class="badge plat">platform</span> Google-reported ROAS dipped <b>1.98× → 1.79×</b>.</li>
+<li><span class="badge plat">platform</span> Nonbrand search ROAS improved: <b>0.95× → 1.41×</b> (Zaki's pull) and <b>0.86× → 1.48×</b> (top-100 visible terms). Roughly half of Google spend sits outside visible search terms.</li>
+<li><b>Brand defense check</b> (Dec 21–23, after unblock): the plain <i>barreletics</i> query cleared at $0.31 CPC on Dec 22 (1 click), while branded modifiers spent <b>$18.11 across 8 clicks</b> ($2.26 avg CPC, 0 conversions).</li>
+<li><b>Focus:</b> separate brand from nonbrand cleanly, and defend against competitors cheaply without paying for organic brand traffic.</li>
+</ul>
+
+<h3 style="font-size:14px;margin:14px 0 4px">3 · Meta — Platform Claims vs Store Truth</h3>
+<ul style="margin:0;padding-left:18px;line-height:1.55">
+<li><span class="badge plat">platform</span> Meta reports Instagram <b>3.57×</b> vs Facebook <b>1.79×</b>.</li>
+<li><span class="badge store">store</span> Shopify last-click returns are nearly identical: <b>0.94× Instagram</b> vs <b>0.88× Facebook</b>. Instagram-attributed orders fell <b>40 → 11</b>.</li>
+<li><span class="badge plat">platform</span> Facebook Reels spent <b>~$511</b> at <b>1.13×</b> platform ROAS (6 purchases) — a key efficiency review item.</li>
+</ul>
+
+<div style="margin-top:14px;padding:10px 12px;border-radius:10px;background:var(--bb);color:var(--tx)">
+<b>Current operating posture (Dec 23):</b> Hold all budgets, campaigns, creatives, and offers unchanged through the holiday window. Review findings together after the holidays before making changes.
+</div>
+</section>
+
 <script>
 const ACT='10152741884925238',SHOP='barreletics';
 const L={meta:`https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=${ACT}`,metaAds:`https://adsmanager.facebook.com/adsmanager/manage/ads?act=${ACT}`,google:'https://ads.google.com/aw/campaigns',pin:'https://ads.pinterest.com/',tiktok:'https://ads.tiktok.com/',shop:`https://admin.shopify.com/store/${SHOP}/orders`,ga:'https://analytics.google.com/analytics/web/',old:'../'};
