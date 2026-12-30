@@ -1,102 +1,102 @@
 {
-  "generated_at": "2026-12-29T21:00:30.051074-05:00",
+  "generated_at": "2026-12-30T14:47:29.819950-05:00",
   "window": {
-    "start": "2026-11-30",
-    "end": "2026-12-29",
-    "label": "Nov 30 \u2013 Dec 29, 2026",
+    "start": "2026-12-01",
+    "end": "2026-12-30",
+    "label": "Dec 1\u201330, 2026",
     "days": 30,
     "mode": "rolling",
     "through": "today",
-    "prior_start": "2026-10-31",
-    "prior_end": "2026-11-29",
-    "prior_label": "Oct 31 \u2013 Nov 29, 2026",
-    "month_start": "2026-10-04",
-    "month_end": "2026-11-02",
-    "month_label": "Oct 4 \u2013 Nov 2, 2026"
+    "prior_start": "2026-11-01",
+    "prior_end": "2026-11-30",
+    "prior_label": "Nov 1\u201330, 2026",
+    "month_start": "2026-10-05",
+    "month_end": "2026-11-03",
+    "month_label": "Oct 5 \u2013 Nov 3, 2026"
   },
   "executive_summary": [
-    "DTC store 217 orders \u00b7 $23,383 (-12% vs Oct 31 \u2013 Nov 29, 2026). Wholesale 4 orders \u00b7 $0 \u2014 not in DTC totals.",
-    "Google PMax \u00b7 Shopify ROAS 1.81\u00d7 on $8,927 \u2014 best paid channel.",
-    "Meta \u00b7 37 Shopify UTM orders \u00b7 ROAS 0.86\u00d7 (platform claims 100 purch).",
-    "Pinterest \u00b7 0 Shopify orders \u00b7 $59 spend.",
+    "DTC store 217 orders \u00b7 $22,876 (-15% vs Nov 1\u201330, 2026). Wholesale 4 orders \u00b7 $0 \u2014 not in DTC totals.",
+    "Google PMax \u00b7 Shopify ROAS 1.88\u00d7 on $8,826 \u2014 best paid channel.",
+    "Meta \u00b7 40 Shopify UTM orders \u00b7 ROAS 0.95\u00d7 (platform claims 98 purch).",
+    "Pinterest \u00b7 1 Shopify orders \u00b7 $40 spend.",
     "Hold Meta budget until Shopify UTM ROAS \u22651.5\u00d7 for 7 days \u00b7 keep Google running."
   ],
   "kpi_vs_target": [
     {
       "kpi": "Paid orders",
       "this_period": 217,
-      "last_period": 225,
+      "last_period": 227,
       "target": 90,
       "unit": "orders",
       "status": "good"
     },
     {
       "kpi": "Shopify revenue",
-      "this_period": 23383,
-      "last_period": 26645,
+      "this_period": 22876,
+      "last_period": 26904,
       "target": 10000,
       "unit": "$",
       "status": "watch"
     },
     {
       "kpi": "Blended MER",
-      "this_period": 2.4,
-      "last_period": 2.5,
+      "this_period": 2.44,
+      "last_period": 2.47,
       "target": 3.0,
       "unit": "\u00d7",
       "status": "good"
     },
     {
       "kpi": "Meta Shopify ROAS",
-      "this_period": 0.86,
-      "last_period": 1.1,
+      "this_period": 0.95,
+      "last_period": 1.04,
       "target": 1.5,
       "unit": "\u00d7",
       "status": "watch"
     },
     {
       "kpi": "Google Shopify ROAS",
-      "this_period": 1.81,
-      "last_period": 1.76,
+      "this_period": 1.88,
+      "last_period": 1.78,
       "target": 3.0,
       "unit": "\u00d7",
       "status": "good"
     },
     {
       "kpi": "Pinterest Shopify orders",
-      "this_period": 0,
+      "this_period": 1,
       "last_period": 3,
       "target": 2,
       "unit": "orders",
-      "status": "bad"
+      "status": "watch"
     }
   ],
   "budget_pacing": {
     "month": "2026-12",
     "mtd_start": "2026-12-01",
-    "mtd_end": "2026-12-29",
-    "month_to_date_spend": 9203,
+    "mtd_end": "2026-12-30",
+    "month_to_date_spend": 9380,
     "monthly_plan": 9800,
-    "projected_month_spend": 9837,
+    "projected_month_spend": 9692,
     "pacing_status": "on_track",
     "spend_includes_estimates": false,
-    "note": "Calendar MTD 2026-12-01\u20132026-12-29 (29 days) \u00b7 from live platform pulls for this calendar month",
+    "note": "Calendar MTD 2026-12-01\u20132026-12-30 (30 days) \u00b7 from live platform pulls for this calendar month",
     "by_channel": [
       {
         "channel": "Meta",
-        "mtd_spend": 4542,
+        "mtd_spend": 4653,
         "monthly_plan": 7500,
         "status": "under",
         "spend_source": "live",
-        "used_pct": 61
+        "used_pct": 62
       },
       {
         "channel": "Google PMax",
-        "mtd_spend": 4621,
+        "mtd_spend": 4686,
         "monthly_plan": 1500,
         "status": "over",
         "spend_source": "live",
-        "used_pct": 308
+        "used_pct": 312
       },
       {
         "channel": "Pinterest",
@@ -112,22 +112,22 @@
     "shopify": {
       "status": "ok",
       "source": "shopify_rest",
-      "note": "DTC paid orders + UTM; wholesale separate; excludes cancelled, test, promo, exchanges \u00b7 pulled 2026-12-29T21:00:30.051074-05:00",
-      "pulled_at": "2026-12-29T21:00:30.051074-05:00"
+      "note": "DTC paid orders + UTM; wholesale separate; excludes cancelled, test, promo, exchanges \u00b7 pulled 2026-12-30T14:47:29.819950-05:00",
+      "pulled_at": "2026-12-30T14:47:29.819950-05:00"
     },
     "blend_meta": {
       "status": "ok",
       "source": "meta_graph_api",
-      "note": "Live pull for Nov 30 \u2013 Dec 29, 2026",
-      "last_live_through": "2026-12-29",
-      "pulled_at": "2026-12-29T21:00:23.541573-05:00"
+      "note": "Live pull for Dec 1\u201330, 2026",
+      "last_live_through": "2026-12-30",
+      "pulled_at": "2026-12-30T14:47:23.657456-05:00"
     },
     "blend_google": {
       "status": "ok",
       "source": "ga4_ad_cost",
-      "note": "Live pull for Nov 30 \u2013 Dec 29, 2026",
-      "last_live_through": "2026-12-29",
-      "pulled_at": "2026-12-29T21:00:23.541573-05:00"
+      "note": "Live pull for Dec 1\u201330, 2026",
+      "last_live_through": "2026-12-30",
+      "pulled_at": "2026-12-30T14:47:23.657456-05:00"
     },
     "blend_pinterest": {
       "status": "ok",
@@ -139,8 +139,8 @@
     "ga4": {
       "status": "ok",
       "source": "ga4_ad_cost",
-      "note": "GA4 advertiserAdCost for Nov 30 \u2013 Dec 29, 2026",
-      "pulled_at": "2026-12-29T21:00:23.541573-05:00"
+      "note": "GA4 advertiserAdCost for Dec 1\u201330, 2026",
+      "pulled_at": "2026-12-30T14:47:23.657456-05:00"
     },
     "shopify_mcp": {
       "status": "skip",
@@ -155,16 +155,16 @@
     "meta": {
       "status": "ok",
       "source": "meta_graph_api",
-      "note": "Live pull for Nov 30 \u2013 Dec 29, 2026",
-      "last_live_through": "2026-12-29",
-      "pulled_at": "2026-12-29T21:00:23.541573-05:00"
+      "note": "Live pull for Dec 1\u201330, 2026",
+      "last_live_through": "2026-12-30",
+      "pulled_at": "2026-12-30T14:47:23.657456-05:00"
     },
     "google": {
       "status": "ok",
       "source": "ga4_ad_cost",
-      "note": "Live pull for Nov 30 \u2013 Dec 29, 2026",
-      "last_live_through": "2026-12-29",
-      "pulled_at": "2026-12-29T21:00:23.541573-05:00"
+      "note": "Live pull for Dec 1\u201330, 2026",
+      "last_live_through": "2026-12-30",
+      "pulled_at": "2026-12-30T14:47:23.657456-05:00"
     },
     "pinterest": {
       "status": "ok",
@@ -176,29 +176,29 @@
   },
   "kpis": {
     "paid_orders": 217,
-    "paid_revenue": 23383.32,
-    "paid_revenue_net": 23246.42,
+    "paid_revenue": 22875.76,
+    "paid_revenue_net": 22738.86,
     "returns_adjusted": 136.9,
     "wholesale_orders": 4,
     "wholesale_revenue": 0.0,
     "wholesale_revenue_net": 0.0,
-    "total_ad_spend": 9725,
-    "blended_mer": 2.4,
-    "blended_mer_net": 2.39,
-    "cpa_blended": 44.82,
-    "aov": 107.76,
-    "aov_net": 107.13,
+    "total_ad_spend": 9380,
+    "blended_mer": 2.44,
+    "blended_mer_net": 2.42,
+    "cpa_blended": 43.22,
+    "aov": 105.42,
+    "aov_net": 104.79,
     "spend_estimated": false,
     "unit_economics": {
       "refunds_recorded": 0.0,
       "returns_adjusted_on_orders": 136.9,
-      "shipping_collected_from_customer": 2672.08,
-      "discounts": 1446.95,
+      "shipping_collected_from_customer": 2632.18,
+      "discounts": 1093.39,
       "returnzap_exchange_orders": 0,
-      "intl_ship_to_orders": 6,
-      "fulfilled_orders": 215,
-      "fulfilled_pct": 99,
-      "avg_shipping_collected": 12.31
+      "intl_ship_to_orders": 5,
+      "fulfilled_orders": 216,
+      "fulfilled_pct": 100,
+      "avg_shipping_collected": 12.13
     },
     "returns_rollup": {
       "refund_return_orders": 2,
@@ -218,58 +218,58 @@
   "channels": [
     {
       "name": "Meta",
-      "spend": 4736.81,
-      "spend_last": 6965.93,
-      "shopify_orders": 37,
-      "shopify_orders_last": 72,
-      "shopify_revenue": 4069,
-      "shopify_revenue_last": 7659,
-      "shopify_roas": 0.86,
-      "shopify_roas_last": 1.1,
-      "shopify_cpa": 128.02,
-      "platform_purchases": 100,
-      "platform_revenue": 10322.84,
-      "platform_roas": 2.18,
+      "spend": 4653.34,
+      "spend_last": 6990.13,
+      "shopify_orders": 40,
+      "shopify_orders_last": 68,
+      "shopify_revenue": 4401,
+      "shopify_revenue_last": 7300,
+      "shopify_roas": 0.95,
+      "shopify_roas_last": 1.04,
+      "shopify_cpa": 116.33,
+      "platform_purchases": 98,
+      "platform_revenue": 10058.34,
+      "platform_roas": 2.16,
       "status": "pull_back",
       "interpretation": "",
-      "spend_month": 7021.12,
-      "shopify_orders_month": 69,
-      "shopify_revenue_month": 6849,
-      "shopify_revenue_net": 4069,
-      "shopify_revenue_net_last": 7315,
-      "shopify_revenue_net_month": 6453,
-      "shopify_roas_month": 0.98,
-      "shopify_roas_net": 0.86,
+      "spend_month": 6975.76,
+      "shopify_orders_month": 68,
+      "shopify_revenue_month": 6687,
+      "shopify_revenue_net": 4401,
+      "shopify_revenue_net_last": 6956,
+      "shopify_revenue_net_month": 6291,
+      "shopify_roas_month": 0.96,
+      "shopify_roas_net": 0.95,
       "spend_source": "live",
-      "impressions": 157702,
-      "clicks": 5358,
-      "ctr": 3.3975,
-      "cpc": 0.88
+      "impressions": 157014,
+      "clicks": 5330,
+      "ctr": 3.3946,
+      "cpc": 0.87
     },
     {
       "name": "Google PMax",
-      "spend": 4929.48,
-      "spend_last": 3161.25,
+      "spend": 4686.47,
+      "spend_last": 3403.32,
       "shopify_orders": 91,
-      "shopify_orders_last": 52,
-      "shopify_revenue": 8927,
-      "shopify_revenue_last": 5572,
-      "shopify_roas": 1.81,
-      "shopify_roas_last": 1.76,
-      "shopify_cpa": 54.17,
-      "platform_purchases": 105,
-      "platform_revenue": 8941.2,
-      "platform_roas": 1.81,
+      "shopify_orders_last": 56,
+      "shopify_revenue": 8826,
+      "shopify_revenue_last": 6063,
+      "shopify_roas": 1.88,
+      "shopify_roas_last": 1.78,
+      "shopify_cpa": 51.5,
+      "platform_purchases": 102,
+      "platform_revenue": 8719.2,
+      "platform_roas": 1.86,
       "status": "watch",
       "interpretation": "",
-      "spend_month": 2485.73,
+      "spend_month": 2578.3,
       "shopify_orders_month": 47,
       "shopify_revenue_month": 4449,
-      "shopify_revenue_net": 8865,
-      "shopify_revenue_net_last": 5498,
+      "shopify_revenue_net": 8763,
+      "shopify_revenue_net_last": 5989,
       "shopify_revenue_net_month": 4375,
-      "shopify_roas_month": 1.79,
-      "shopify_roas_net": 1.8,
+      "shopify_roas_month": 1.73,
+      "shopify_roas_net": 1.87,
       "spend_source": "live",
       "impressions": null,
       "clicks": null,
@@ -278,24 +278,24 @@
     },
     {
       "name": "Pinterest",
-      "spend": 59.04,
-      "spend_last": 521.74,
-      "shopify_orders": 0,
+      "spend": 39.88,
+      "spend_last": 514.3,
+      "shopify_orders": 1,
       "shopify_orders_last": 3,
-      "shopify_revenue": 0,
+      "shopify_revenue": 84,
       "shopify_revenue_last": 308,
       "shopify_roas": null,
-      "shopify_roas_last": 0.59,
-      "shopify_cpa": null,
+      "shopify_roas_last": 0.6,
+      "shopify_cpa": 39.88,
       "platform_purchases": 0,
       "platform_revenue": 0,
       "platform_roas": 0,
       "status": "watch",
       "interpretation": "",
-      "spend_month": 707.02,
+      "spend_month": 716.74,
       "shopify_orders_month": 4,
       "shopify_revenue_month": 336,
-      "shopify_revenue_net": 0,
+      "shopify_revenue_net": 84,
       "shopify_revenue_net_last": 308,
       "shopify_revenue_net_month": 336,
       "shopify_roas_month": 0.47,
@@ -312,22 +312,15 @@
   "anomalies": [
     {
       "metric": "Store revenue",
-      "change": "-12%",
-      "vs": "Oct 31 \u2013 Nov 29, 2026",
+      "change": "-15%",
+      "vs": "Nov 1\u201330, 2026",
       "cause": "Rolling DTC revenue vs prior window (Shopify REST).",
       "response": "Use channel compare for attribution; do not react to a single metric alone."
     },
     {
-      "metric": "Meta Shopify ROAS",
-      "change": "-22%",
-      "vs": "Oct 31 \u2013 Nov 29, 2026",
-      "cause": "UTM-attributed Shopify revenue \u00f7 spend for this window.",
-      "response": "Judge on Shopify UTM ROAS; verify spend is live not estimated."
-    },
-    {
       "metric": "Pinterest Shopify ROAS",
       "change": "-100%",
-      "vs": "Oct 31 \u2013 Nov 29, 2026",
+      "vs": "Nov 1\u201330, 2026",
       "cause": "UTM-attributed Shopify revenue \u00f7 spend for this window.",
       "response": "Judge on Shopify UTM ROAS; verify spend is live not estimated."
     }
@@ -531,14 +524,14 @@
     },
     {
       "priority": 2,
-      "action": "Pinterest \u2014 low volume; watch spend vs Shopify orders",
+      "action": "Pinterest \u2014 1 Shopify orders; read Creative Test and scale or cut",
       "owner": "Zaki",
-      "due": "Weekly",
+      "due": "This week",
       "expected": ""
     },
     {
       "priority": 3,
-      "action": "Meta attribution gap \u2014 platform 100 purch vs 37 Shopify UTM orders",
+      "action": "Meta attribution gap \u2014 platform 98 purch vs 40 Shopify UTM orders",
       "owner": "Andrew",
       "due": "Weekly",
       "expected": ""
@@ -554,15 +547,15 @@
     },
     {
       "id": 2,
-      "status": "watch",
-      "action": "Pinterest \u2014 low volume; watch spend vs Shopify orders",
+      "status": "open",
+      "action": "Pinterest \u2014 1 Shopify orders; read Creative Test and scale or cut",
       "owner": "Zaki",
-      "due": "Weekly"
+      "due": "This week"
     },
     {
       "id": 3,
       "status": "watch",
-      "action": "Meta attribution gap \u2014 platform 100 purch vs 37 Shopify UTM orders",
+      "action": "Meta attribution gap \u2014 platform 98 purch vs 40 Shopify UTM orders",
       "owner": "Andrew",
       "due": "Weekly"
     }
@@ -608,37 +601,37 @@
     {
       "campaign": "Barreletix | Prospecting | CBO | US | May",
       "ad": "IG Reel | Organic Winner 5.01x | Prospecting | Nov 18 2026",
-      "spend": 1735,
+      "spend": 1704,
       "purch": 38,
-      "roas": 2.41
+      "roas": 2.48
     },
     {
       "campaign": "BAR | Retargeting | US | Nov 2026",
       "ad": "RT | Upgrade Your Grip | Video | Nov 2026",
-      "spend": 884,
-      "purch": 25,
-      "roas": 2.5
+      "spend": 881,
+      "purch": 26,
+      "roas": 2.53
     },
     {
       "campaign": "BAR | Creative Test | Broad | US",
       "ad": "Video | Your Pilates Grip Upgrade | Reformer | Dec 2026",
-      "spend": 818,
+      "spend": 849,
       "purch": 18,
-      "roas": 2.32
+      "roas": 2.24
     },
     {
       "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
       "ad": "Video | Buy 2 Save 10% | SAVE2 | Dec 2026",
-      "spend": 491,
+      "spend": 505,
       "purch": 10,
-      "roas": 2.5
+      "roas": 2.43
     },
     {
       "campaign": "BAR | Creative Test | Broad | US",
       "ad": "IG Reel | Organic Winner 5.01x | Nov 14 2026",
-      "spend": 380,
-      "purch": 5,
-      "roas": 1.08
+      "spend": 333,
+      "purch": 3,
+      "roas": 0.72
     }
   ],
   "ga4_funnel": {
@@ -650,8 +643,7 @@
     "note": "GA4 purchases \u2260 Shopify \u2014 direction only"
   },
   "daily_orders": {
-    "2026-12-07": 4,
-    "2026-12-08": 13,
+    "2026-12-08": 8,
     "2026-12-09": 7,
     "2026-12-10": 15,
     "2026-12-11": 11,
@@ -672,34 +664,10 @@
     "2026-12-26": 4,
     "2026-12-27": 10,
     "2026-12-28": 7,
-    "2026-12-29": 4
+    "2026-12-29": 6,
+    "2026-12-30": 7
   },
   "history_weekly": [
-    {
-      "label": "Nov 19 \u2013 Dec 18, 2026",
-      "start": "2026-11-19",
-      "end": "2026-12-18",
-      "days": 30,
-      "orders": 237,
-      "revenue": 24867,
-      "revenue_net": 24722,
-      "ad_spend": 10625,
-      "mer": 2.34,
-      "channels": {
-        "Meta": {
-          "orders": 36,
-          "revenue": 3728
-        },
-        "Google": {
-          "orders": 102,
-          "revenue": 10227
-        },
-        "Pinterest": {
-          "orders": 2,
-          "revenue": 242
-        }
-      }
-    },
     {
       "label": "Nov 20 \u2013 Dec 19, 2026",
       "start": "2026-11-20",
@@ -974,6 +942,31 @@
           "revenue": 0
         }
       }
+    },
+    {
+      "label": "Dec 1\u201330, 2026",
+      "start": "2026-12-01",
+      "end": "2026-12-30",
+      "days": 30,
+      "orders": 217,
+      "revenue": 22876,
+      "revenue_net": 22739,
+      "ad_spend": 9380,
+      "mer": 2.44,
+      "channels": {
+        "Meta": {
+          "orders": 40,
+          "revenue": 4401
+        },
+        "Google": {
+          "orders": 91,
+          "revenue": 8826
+        },
+        "Pinterest": {
+          "orders": 1,
+          "revenue": 84
+        }
+      }
     }
   ],
   "thresholds": {
@@ -984,20 +977,20 @@
   },
   "prior_period": {
     "window": {
-      "start": "2026-10-31",
-      "end": "2026-11-29",
-      "label": "Oct 31 \u2013 Nov 29, 2026",
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "label": "Nov 1\u201330, 2026",
       "days": 30
     },
     "kpis": {
-      "paid_orders": 225,
-      "paid_revenue": 26645.0,
-      "paid_revenue_net": 25941.98,
+      "paid_orders": 227,
+      "paid_revenue": 26903.95,
+      "paid_revenue_net": 26200.93,
       "wholesale_orders": 3,
       "wholesale_revenue": 1114.0,
-      "total_ad_spend": 10649,
-      "blended_mer": 2.5,
-      "blended_mer_net": 2.44
+      "total_ad_spend": 10908,
+      "blended_mer": 2.47,
+      "blended_mer_net": 2.4
     },
     "wholesale": {
       "orders": 3,
@@ -1017,8 +1010,7 @@
     }
   },
   "daily_revenue": {
-    "2026-12-07": 743.23,
-    "2026-12-08": 1368.08,
+    "2026-12-08": 715.4,
     "2026-12-09": 910.7,
     "2026-12-10": 1467.2,
     "2026-12-11": 945.22,
@@ -1039,11 +1031,11 @@
     "2026-12-26": 329.62,
     "2026-12-27": 904.83,
     "2026-12-28": 709.05,
-    "2026-12-29": 461.6
+    "2026-12-29": 710.5,
+    "2026-12-30": 639.45
   },
   "daily_revenue_net": {
-    "2026-12-07": 743.23,
-    "2026-12-08": 1231.18,
+    "2026-12-08": 578.5,
     "2026-12-09": 910.7,
     "2026-12-10": 1467.2,
     "2026-12-11": 945.22,
@@ -1064,24 +1056,25 @@
     "2026-12-26": 329.62,
     "2026-12-27": 904.83,
     "2026-12-28": 709.05,
-    "2026-12-29": 461.6
+    "2026-12-29": 710.5,
+    "2026-12-30": 639.45
   },
   "prior_month": {
     "window": {
-      "start": "2026-10-04",
-      "end": "2026-11-02",
-      "label": "Oct 4 \u2013 Nov 2, 2026",
+      "start": "2026-10-05",
+      "end": "2026-11-03",
+      "label": "Oct 5 \u2013 Nov 3, 2026",
       "days": 30
     },
     "kpis": {
       "paid_orders": 184,
-      "paid_revenue": 19105.47,
-      "paid_revenue_net": 18236.07,
+      "paid_revenue": 19104.87,
+      "paid_revenue_net": 18235.47,
       "wholesale_orders": 1,
       "wholesale_revenue": 374.0,
-      "total_ad_spend": 9725,
-      "blended_mer": 1.96,
-      "blended_mer_net": 1.88
+      "total_ad_spend": 9380,
+      "blended_mer": 2.04,
+      "blended_mer_net": 1.94
     },
     "wholesale": {
       "orders": 1,
@@ -1106,19 +1099,19 @@
         "Meta": {
           "status": "ok",
           "source": "meta_graph_api",
-          "pulled_at": "2026-12-29T20:59:52.455104-05:00",
-          "window_end": "2026-12-29"
+          "pulled_at": "2026-12-30T14:47:06.262837-05:00",
+          "window_end": "2026-12-30"
         },
         "Google": {
           "status": "ok",
           "source": "ga4_ad_cost",
-          "pulled_at": "2026-12-29T20:59:52.455104-05:00",
-          "window_end": "2026-12-29"
+          "pulled_at": "2026-12-30T14:47:06.262837-05:00",
+          "window_end": "2026-12-30"
         },
         "Pinterest": {
           "status": "pending",
           "source": "pinterest_api",
-          "window_end": "2026-12-29",
+          "window_end": "2026-12-30",
           "note": "No Blend spend in this date window",
           "error": "Pinterest API: Authentication failed."
         }
@@ -1127,55 +1120,55 @@
         "Pinterest": "Pinterest API: Authentication failed."
       },
       "window": {
-        "start": "2026-12-23",
-        "end": "2026-12-29",
-        "label": "Dec 23\u201329, 2026",
+        "start": "2026-12-24",
+        "end": "2026-12-30",
+        "label": "Dec 24\u201330, 2026",
         "days": 7,
         "mode": "rolling",
         "through": "today",
-        "prior_start": "2026-12-16",
-        "prior_end": "2026-12-22",
-        "prior_label": "Dec 16\u201322, 2026",
-        "month_start": "2026-11-19",
-        "month_end": "2026-11-25",
-        "month_label": "Nov 19\u201325, 2026"
+        "prior_start": "2026-12-17",
+        "prior_end": "2026-12-23",
+        "prior_label": "Dec 17\u201323, 2026",
+        "month_start": "2026-11-20",
+        "month_end": "2026-11-26",
+        "month_label": "Nov 20\u201326, 2026"
       },
       "kpis": {
-        "paid_orders": 44,
-        "paid_revenue": 4333.58,
-        "paid_revenue_net": 4333.58,
+        "paid_orders": 51,
+        "paid_revenue": 5048.15,
+        "paid_revenue_net": 5048.15,
         "returns_adjusted": 0.0,
         "wholesale_orders": 2,
         "wholesale_revenue": 0.0,
         "wholesale_revenue_net": 0.0,
-        "total_ad_spend": 1566,
-        "blended_mer": 2.77,
-        "blended_mer_net": 2.77,
-        "cpa_blended": 35.6,
-        "aov": 98.49,
-        "aov_net": 98.49,
+        "total_ad_spend": 1548,
+        "blended_mer": 3.26,
+        "blended_mer_net": 3.26,
+        "cpa_blended": 30.36,
+        "aov": 98.98,
+        "aov_net": 98.98,
         "spend_estimated": false,
         "unit_economics": {
           "refunds_recorded": 0.0,
           "returns_adjusted_on_orders": 0.0,
-          "shipping_collected_from_customer": 534.15,
-          "discounts": 183.19,
+          "shipping_collected_from_customer": 610.8,
+          "discounts": 205.39,
           "returnzap_exchange_orders": 0,
           "intl_ship_to_orders": 2,
-          "fulfilled_orders": 42,
-          "fulfilled_pct": 95,
-          "avg_shipping_collected": 12.14
+          "fulfilled_orders": 50,
+          "fulfilled_pct": 98,
+          "avg_shipping_collected": 11.98
         },
         "returns_rollup": {
           "refund_return_orders": 0,
           "refund_returns_cash_completed": 0,
           "refund_returns_in_progress": 0,
           "refund_returns_closed": 0,
-          "exchange_orders": 5,
+          "exchange_orders": 3,
           "refunds_cash_out": 0.0,
           "return_fee_kept_est": 0.0,
-          "exchange_outbound_cost_modeled": 45.0,
-          "returns_cash_cost": 45.0,
+          "exchange_outbound_cost_modeled": 27.0,
+          "returns_cash_cost": 27.0,
           "policy_note": "Refund returns: $7.95 kept per return (deducted from refund). Exchanges: $0 to customer; tag ReturnZap Exchanged on resolve.",
           "scope_note": "Refund RMAs: Shopify Return objects (ReturnZap). Exchanges: ReturnZap Exchanged tag. Cash out only after refund processed on order.",
           "shopify_returns_samples": []
@@ -1184,58 +1177,58 @@
       "channels": [
         {
           "name": "Meta",
-          "spend": 985.55,
-          "spend_last": 1070.96,
-          "shopify_orders": 10,
-          "shopify_orders_last": 14,
-          "shopify_revenue": 976,
-          "shopify_revenue_last": 1582,
-          "shopify_roas": 0.99,
-          "shopify_roas_last": 1.48,
-          "shopify_cpa": 98.55,
-          "platform_purchases": 14,
-          "platform_revenue": 1312.2,
-          "platform_roas": 1.33,
-          "status": "pull_back",
+          "spend": 951.02,
+          "spend_last": 1036.84,
+          "shopify_orders": 14,
+          "shopify_orders_last": 12,
+          "shopify_revenue": 1393,
+          "shopify_revenue_last": 1298,
+          "shopify_roas": 1.46,
+          "shopify_roas_last": 1.25,
+          "shopify_cpa": 67.93,
+          "platform_purchases": 17,
+          "platform_revenue": 1645.05,
+          "platform_roas": 1.73,
+          "status": "watch",
           "interpretation": "",
-          "spend_month": 1530.12,
-          "shopify_orders_month": 11,
-          "shopify_revenue_month": 968,
-          "shopify_revenue_net": 976,
-          "shopify_revenue_net_last": 1582,
-          "shopify_revenue_net_month": 894,
-          "shopify_roas_month": 0.63,
-          "shopify_roas_net": 0.99,
+          "spend_month": 1520.82,
+          "shopify_orders_month": 9,
+          "shopify_revenue_month": 749,
+          "shopify_revenue_net": 1393,
+          "shopify_revenue_net_last": 1298,
+          "shopify_revenue_net_month": 675,
+          "shopify_roas_month": 0.49,
+          "shopify_roas_net": 1.46,
           "spend_source": "live",
-          "impressions": 33806,
-          "clicks": 1225,
-          "ctr": 3.6236,
-          "cpc": 0.8
+          "impressions": 32068,
+          "clicks": 1168,
+          "ctr": 3.6423,
+          "cpc": 0.81
         },
         {
           "name": "Google PMax",
-          "spend": 580.88,
-          "spend_last": 922.1,
-          "shopify_orders": 18,
-          "shopify_orders_last": 32,
-          "shopify_revenue": 1723,
-          "shopify_revenue_last": 3142,
-          "shopify_roas": 2.97,
-          "shopify_roas_last": 3.41,
-          "shopify_cpa": 32.27,
-          "platform_purchases": 14,
-          "platform_revenue": 1076.7,
-          "platform_roas": 1.85,
-          "status": "watch",
+          "spend": 597.25,
+          "spend_last": 795.79,
+          "shopify_orders": 21,
+          "shopify_orders_last": 26,
+          "shopify_revenue": 2027,
+          "shopify_revenue_last": 2642,
+          "shopify_roas": 3.39,
+          "shopify_roas_last": 3.32,
+          "shopify_cpa": 28.44,
+          "platform_purchases": 15,
+          "platform_revenue": 1202.5,
+          "platform_roas": 2.01,
+          "status": "good",
           "interpretation": "",
-          "spend_month": 608.14,
+          "spend_month": 584.81,
           "shopify_orders_month": 8,
           "shopify_revenue_month": 712,
-          "shopify_revenue_net": 1723,
-          "shopify_revenue_net_last": 3142,
+          "shopify_revenue_net": 2027,
+          "shopify_revenue_net_last": 2642,
           "shopify_revenue_net_month": 712,
-          "shopify_roas_month": 1.17,
-          "shopify_roas_net": 2.97,
+          "shopify_roas_month": 1.22,
+          "shopify_roas_net": 3.39,
           "spend_source": "live",
           "impressions": null,
           "clicks": null,
@@ -1246,25 +1239,25 @@
           "name": "Pinterest",
           "spend": 0.0,
           "spend_last": 0.0,
-          "shopify_orders": 0,
+          "shopify_orders": 1,
           "shopify_orders_last": 0,
-          "shopify_revenue": 0,
+          "shopify_revenue": 84,
           "shopify_revenue_last": 0,
           "shopify_roas": 0.0,
           "shopify_roas_last": null,
-          "shopify_cpa": null,
+          "shopify_cpa": 0.0,
           "platform_purchases": 0,
           "platform_revenue": 0,
           "platform_roas": 0,
           "status": "watch",
           "interpretation": "",
-          "spend_month": 137.93,
-          "shopify_orders_month": 0,
-          "shopify_revenue_month": 0,
-          "shopify_revenue_net": 0,
+          "spend_month": 138.21,
+          "shopify_orders_month": 1,
+          "shopify_revenue_month": 136,
+          "shopify_revenue_net": 84,
           "shopify_revenue_net_last": 0,
-          "shopify_revenue_net_month": 0,
-          "shopify_roas_month": 0.0,
+          "shopify_revenue_net_month": 136,
+          "shopify_roas_month": 0.98,
           "shopify_roas_net": 0.0,
           "spend_source": "pending",
           "impressions": null,
@@ -1276,31 +1269,34 @@
         }
       ],
       "daily_orders": {
-        "2026-12-23": 3,
+        "2026-12-23": 1,
         "2026-12-24": 11,
         "2026-12-25": 5,
         "2026-12-26": 4,
         "2026-12-27": 10,
         "2026-12-28": 7,
-        "2026-12-29": 4
+        "2026-12-29": 6,
+        "2026-12-30": 7
       },
       "daily_revenue": {
-        "2026-12-23": 257.73,
+        "2026-12-23": 83.95,
         "2026-12-24": 1077.2,
         "2026-12-25": 593.55,
         "2026-12-26": 329.62,
         "2026-12-27": 904.83,
         "2026-12-28": 709.05,
-        "2026-12-29": 461.6
+        "2026-12-29": 710.5,
+        "2026-12-30": 639.45
       },
       "daily_revenue_net": {
-        "2026-12-23": 257.73,
+        "2026-12-23": 83.95,
         "2026-12-24": 1077.2,
         "2026-12-25": 593.55,
         "2026-12-26": 329.62,
         "2026-12-27": 904.83,
         "2026-12-28": 709.05,
-        "2026-12-29": 461.6
+        "2026-12-29": 710.5,
+        "2026-12-30": 639.45
       },
       "wholesale": {
         "orders": 2,
@@ -1319,10 +1315,11 @@
         }
       },
       "excluded": {
-        "orders": 23,
+        "orders": 20,
         "by_reason": {
+          "cancelled": 17,
           "promo": 1,
-          "zero": 22
+          "zero": 2
         },
         "samples": [
           {
@@ -1330,83 +1327,83 @@
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6715",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6714",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6713",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6712",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6711",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6710",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6709",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           }
         ]
       },
       "prior_period": {
         "window": {
-          "start": "2026-12-16",
-          "end": "2026-12-22",
-          "label": "Dec 16\u201322, 2026",
+          "start": "2026-12-17",
+          "end": "2026-12-23",
+          "label": "Dec 17\u201323, 2026",
           "days": 7
         },
         "kpis": {
-          "paid_orders": 83,
-          "paid_revenue": 9293.09,
-          "paid_revenue_net": 9293.09,
+          "paid_orders": 67,
+          "paid_revenue": 7562.16,
+          "paid_revenue_net": 7562.16,
           "wholesale_orders": 2,
           "wholesale_revenue": 0.0,
-          "total_ad_spend": 1993,
-          "blended_mer": 4.66,
-          "blended_mer_net": 4.66
+          "total_ad_spend": 1833,
+          "blended_mer": 4.13,
+          "blended_mer_net": 4.13
         },
         "wholesale": {
           "orders": 2,
@@ -1427,83 +1424,83 @@
       },
       "prior_month": {
         "window": {
-          "start": "2026-11-19",
-          "end": "2026-11-25",
-          "label": "Nov 19\u201325, 2026",
+          "start": "2026-11-20",
+          "end": "2026-11-26",
+          "label": "Nov 20\u201326, 2026",
           "days": 7
         },
         "kpis": {
-          "paid_orders": 41,
-          "paid_revenue": 4435.43,
-          "paid_revenue_net": 4361.43,
-          "wholesale_orders": 1,
-          "wholesale_revenue": 592.0,
-          "total_ad_spend": 1566,
-          "blended_mer": 2.83,
-          "blended_mer_net": 2.78
+          "paid_orders": 34,
+          "paid_revenue": 3815.0,
+          "paid_revenue_net": 3741.0,
+          "wholesale_orders": 0,
+          "wholesale_revenue": 0.0,
+          "total_ad_spend": 1548,
+          "blended_mer": 2.46,
+          "blended_mer_net": 2.42
         },
         "wholesale": {
-          "orders": 1,
-          "revenue": 592.0,
-          "revenue_net": 592.0,
+          "orders": 0,
+          "revenue": 0.0,
+          "revenue_net": 0.0,
           "unit_economics": {
             "refunds_recorded": 0.0,
             "returns_adjusted_on_orders": 0.0,
             "shipping_collected_from_customer": 0.0,
-            "discounts": 592.0,
+            "discounts": 0.0,
             "returnzap_exchange_orders": 0,
             "intl_ship_to_orders": 0,
-            "fulfilled_orders": 1,
-            "fulfilled_pct": 100,
-            "avg_shipping_collected": 0.0
+            "fulfilled_orders": 0,
+            "fulfilled_pct": 0,
+            "avg_shipping_collected": 0
           }
         }
       },
       "director_economics": {
-        "window_label": "Dec 23\u201329, 2026",
+        "window_label": "Dec 24\u201330, 2026",
         "returns_rollup": {
           "refund_return_orders": 0,
           "refund_returns_cash_completed": 0,
           "refund_returns_in_progress": 0,
           "refund_returns_closed": 0,
-          "exchange_orders": 5,
+          "exchange_orders": 3,
           "refunds_cash_out": 0.0,
           "return_fee_kept_est": 0.0,
-          "exchange_outbound_cost_modeled": 45.0,
-          "returns_cash_cost": 45.0,
+          "exchange_outbound_cost_modeled": 27.0,
+          "returns_cash_cost": 27.0,
           "policy_note": "Refund returns: $7.95 kept per return (deducted from refund). Exchanges: $0 to customer; tag ReturnZap Exchanged on resolve.",
           "scope_note": "Refund RMAs: Shopify Return objects (ReturnZap). Exchanges: ReturnZap Exchanged tag. Cash out only after refund processed on order.",
           "shopify_returns_samples": []
         },
-        "mer_gross": 2.77,
-        "mer_net": 2.77,
-        "mer_after_exchange_cost": 2.74,
-        "store_after_exchange_cost": 4288.58,
-        "shopify_roas_blended": 1.72,
-        "halo_revenue": 1634.58,
-        "halo_orders": 16,
-        "halo_index": 1.04,
-        "ad_spend": 1566,
-        "store_revenue_gross": 4333.58,
-        "store_revenue_net": 4333.58,
+        "mer_gross": 3.26,
+        "mer_net": 3.26,
+        "mer_after_exchange_cost": 3.24,
+        "store_after_exchange_cost": 5021.15,
+        "shopify_roas_blended": 2.26,
+        "halo_revenue": 1544.15,
+        "halo_orders": 15,
+        "halo_index": 1.0,
+        "ad_spend": 1548,
+        "store_revenue_gross": 5048.15,
+        "store_revenue_net": 5048.15,
         "refunds_and_adjustments": 0.0,
         "refunds_recorded": 0.0,
-        "shipping_collected": 534.15,
-        "discounts": 183.19,
-        "returnzap_exchanges": 5,
+        "shipping_collected": 610.8,
+        "discounts": 205.39,
+        "returnzap_exchanges": 3,
         "returnzap_status": "shopify_tags_only",
         "returnzap_note": "Exchanges: Shopify tag ReturnZap Exchanged. Refund RMAs: Shopify Return in progress / refund $. ReturnZap API not wired.",
         "intl_ship_to_orders": 2,
-        "fulfilled_pct": 95,
+        "fulfilled_pct": 98,
         "modeled_cogs_pct": 0.38,
         "modeled_fulfillment_per_order": 9.0,
-        "estimated_contribution": 724.82,
-        "contribution_mer": 0.46,
+        "estimated_contribution": 1122.85,
+        "contribution_mer": 0.73,
         "model_disclaimer": "Modeled contribution only \u2014 replace with Xero COGS + actual 3PL when available",
         "strategy_lines": [
-          "MER 2.77\u00d7 \u2014 acceptable; improve tagged Shopify ROAS or reduce waste (Pinterest / dead intl).",
-          "Halo ~$1,635 (16 orders) not ad-tagged \u2014 likely organic/direct/email; MER includes this.",
-          "Tagged Shopify ROAS 1.72\u00d7 \u2014 measurable ads at/above gate."
+          "MER 3.26\u00d7 \u2014 total store supports ad spend; watch modeled contribution before scaling.",
+          "Halo ~$1,544 (15 orders) not ad-tagged \u2014 likely organic/direct/email; MER includes this.",
+          "Tagged Shopify ROAS 2.26\u00d7 \u2014 measurable ads at/above gate."
         ]
       }
     },
@@ -1512,19 +1509,19 @@
         "Meta": {
           "status": "ok",
           "source": "meta_graph_api",
-          "pulled_at": "2026-12-29T21:00:07.938812-05:00",
-          "window_end": "2026-12-29"
+          "pulled_at": "2026-12-30T14:47:15.540696-05:00",
+          "window_end": "2026-12-30"
         },
         "Google": {
           "status": "ok",
           "source": "ga4_ad_cost",
-          "pulled_at": "2026-12-29T21:00:07.938812-05:00",
-          "window_end": "2026-12-29"
+          "pulled_at": "2026-12-30T14:47:15.540696-05:00",
+          "window_end": "2026-12-30"
         },
         "Pinterest": {
           "status": "pending",
           "source": "pinterest_api",
-          "window_end": "2026-12-29",
+          "window_end": "2026-12-30",
           "note": "No Blend spend in this date window",
           "error": "Pinterest API: Authentication failed."
         }
@@ -1533,44 +1530,44 @@
         "Pinterest": "Pinterest API: Authentication failed."
       },
       "window": {
-        "start": "2026-12-16",
-        "end": "2026-12-29",
-        "label": "Dec 16\u201329, 2026",
+        "start": "2026-12-17",
+        "end": "2026-12-30",
+        "label": "Dec 17\u201330, 2026",
         "days": 14,
         "mode": "rolling",
         "through": "today",
-        "prior_start": "2026-12-02",
-        "prior_end": "2026-12-15",
-        "prior_label": "Dec 2\u201315, 2026",
-        "month_start": "2026-11-05",
-        "month_end": "2026-11-18",
-        "month_label": "Nov 5\u201318, 2026"
+        "prior_start": "2026-12-03",
+        "prior_end": "2026-12-16",
+        "prior_label": "Dec 3\u201316, 2026",
+        "month_start": "2026-11-06",
+        "month_end": "2026-11-19",
+        "month_label": "Nov 6\u201319, 2026"
       },
       "kpis": {
-        "paid_orders": 127,
-        "paid_revenue": 13626.67,
-        "paid_revenue_net": 13626.67,
+        "paid_orders": 118,
+        "paid_revenue": 12610.31,
+        "paid_revenue_net": 12610.31,
         "returns_adjusted": 0.0,
         "wholesale_orders": 4,
         "wholesale_revenue": 0.0,
         "wholesale_revenue_net": 0.0,
-        "total_ad_spend": 3559,
-        "blended_mer": 3.83,
-        "blended_mer_net": 3.83,
-        "cpa_blended": 28.03,
-        "aov": 107.3,
-        "aov_net": 107.3,
+        "total_ad_spend": 3381,
+        "blended_mer": 3.73,
+        "blended_mer_net": 3.73,
+        "cpa_blended": 28.65,
+        "aov": 106.87,
+        "aov_net": 106.87,
         "spend_estimated": false,
         "unit_economics": {
           "refunds_recorded": 0.0,
           "returns_adjusted_on_orders": 0.0,
-          "shipping_collected_from_customer": 1662.46,
-          "discounts": 923.19,
+          "shipping_collected_from_customer": 1560.0,
+          "discounts": 875.09,
           "returnzap_exchange_orders": 0,
           "intl_ship_to_orders": 4,
-          "fulfilled_orders": 125,
-          "fulfilled_pct": 98,
-          "avg_shipping_collected": 13.09
+          "fulfilled_orders": 117,
+          "fulfilled_pct": 99,
+          "avg_shipping_collected": 13.22
         },
         "returns_rollup": {
           "refund_return_orders": 0,
@@ -1590,58 +1587,58 @@
       "channels": [
         {
           "name": "Meta",
-          "spend": 2056.51,
-          "spend_last": 2246.46,
-          "shopify_orders": 24,
-          "shopify_orders_last": 21,
-          "shopify_revenue": 2558,
-          "shopify_revenue_last": 2149,
-          "shopify_roas": 1.24,
-          "shopify_roas_last": 0.96,
-          "shopify_cpa": 85.69,
-          "platform_purchases": 37,
-          "platform_revenue": 4343.19,
-          "platform_roas": 2.11,
+          "spend": 1987.86,
+          "spend_last": 2249.14,
+          "shopify_orders": 26,
+          "shopify_orders_last": 24,
+          "shopify_revenue": 2691,
+          "shopify_revenue_last": 2517,
+          "shopify_roas": 1.35,
+          "shopify_roas_last": 1.12,
+          "shopify_cpa": 76.46,
+          "platform_purchases": 39,
+          "platform_revenue": 4469.24,
+          "platform_roas": 2.25,
           "status": "watch",
           "interpretation": "",
-          "spend_month": 3417.67,
-          "shopify_orders_month": 38,
-          "shopify_revenue_month": 4165,
-          "shopify_revenue_net": 2558,
-          "shopify_revenue_net_last": 2149,
-          "shopify_revenue_net_month": 3969,
-          "shopify_roas_month": 1.22,
-          "shopify_roas_net": 1.24,
+          "spend_month": 3349.73,
+          "shopify_orders_month": 40,
+          "shopify_revenue_month": 4385,
+          "shopify_revenue_net": 2691,
+          "shopify_revenue_net_last": 2517,
+          "shopify_revenue_net_month": 4189,
+          "shopify_roas_month": 1.31,
+          "shopify_roas_net": 1.35,
           "spend_source": "live",
-          "impressions": 69713,
-          "clicks": 2392,
-          "ctr": 3.4312,
-          "cpc": 0.86
+          "impressions": 66561,
+          "clicks": 2333,
+          "ctr": 3.5051,
+          "cpc": 0.85
         },
         {
           "name": "Google PMax",
-          "spend": 1502.98,
-          "spend_last": 2937.57,
-          "shopify_orders": 50,
-          "shopify_orders_last": 70,
-          "shopify_revenue": 4865,
-          "shopify_revenue_last": 6955,
-          "shopify_roas": 3.24,
-          "shopify_roas_last": 2.37,
-          "shopify_cpa": 30.06,
-          "platform_purchases": 40,
-          "platform_revenue": 3282.8,
-          "platform_roas": 2.18,
+          "spend": 1393.04,
+          "spend_last": 2870.48,
+          "shopify_orders": 47,
+          "shopify_orders_last": 68,
+          "shopify_revenue": 4669,
+          "shopify_revenue_last": 6731,
+          "shopify_roas": 3.35,
+          "shopify_roas_last": 2.34,
+          "shopify_cpa": 29.64,
+          "platform_purchases": 35,
+          "platform_revenue": 2916.5,
+          "platform_roas": 2.09,
           "status": "good",
           "interpretation": "",
-          "spend_month": 1643.64,
-          "shopify_orders_month": 26,
-          "shopify_revenue_month": 2793,
-          "shopify_revenue_net": 4865,
-          "shopify_revenue_net_last": 6892,
-          "shopify_revenue_net_month": 2793,
-          "shopify_roas_month": 1.7,
-          "shopify_roas_net": 3.24,
+          "spend_month": 1627.29,
+          "shopify_orders_month": 24,
+          "shopify_revenue_month": 2625,
+          "shopify_revenue_net": 4669,
+          "shopify_revenue_net_last": 6668,
+          "shopify_revenue_net_month": 2625,
+          "shopify_roas_month": 1.61,
+          "shopify_roas_net": 3.35,
           "spend_source": "live",
           "impressions": null,
           "clicks": null,
@@ -1651,24 +1648,24 @@
         {
           "name": "Pinterest",
           "spend": 0.0,
-          "spend_last": 19.74,
-          "shopify_orders": 0,
-          "shopify_orders_last": 2,
-          "shopify_revenue": 0,
-          "shopify_revenue_last": 242,
+          "spend_last": 0.0,
+          "shopify_orders": 1,
+          "shopify_orders_last": 1,
+          "shopify_revenue": 84,
+          "shopify_revenue_last": 84,
           "shopify_roas": 0.0,
-          "shopify_roas_last": 12.25,
-          "shopify_cpa": null,
+          "shopify_roas_last": null,
+          "shopify_cpa": 0.0,
           "platform_purchases": 0,
           "platform_revenue": 0,
           "platform_roas": 0,
           "status": "watch",
           "interpretation": "",
-          "spend_month": 194.29,
+          "spend_month": 194.45,
           "shopify_orders_month": 2,
           "shopify_revenue_month": 172,
-          "shopify_revenue_net": 0,
-          "shopify_revenue_net_last": 242,
+          "shopify_revenue_net": 84,
+          "shopify_revenue_net_last": 84,
           "shopify_revenue_net_month": 172,
           "shopify_roas_month": 0.88,
           "shopify_roas_net": 0.0,
@@ -1682,8 +1679,6 @@
         }
       ],
       "daily_orders": {
-        "2026-12-15": 1,
-        "2026-12-16": 17,
         "2026-12-17": 14,
         "2026-12-18": 10,
         "2026-12-19": 11,
@@ -1696,11 +1691,10 @@
         "2026-12-26": 4,
         "2026-12-27": 10,
         "2026-12-28": 7,
-        "2026-12-29": 4
+        "2026-12-29": 6,
+        "2026-12-30": 7
       },
       "daily_revenue": {
-        "2026-12-15": 83.95,
-        "2026-12-16": 1820.76,
         "2026-12-17": 1295.32,
         "2026-12-18": 1212.78,
         "2026-12-19": 1135.53,
@@ -1713,11 +1707,10 @@
         "2026-12-26": 329.62,
         "2026-12-27": 904.83,
         "2026-12-28": 709.05,
-        "2026-12-29": 461.6
+        "2026-12-29": 710.5,
+        "2026-12-30": 639.45
       },
       "daily_revenue_net": {
-        "2026-12-15": 83.95,
-        "2026-12-16": 1820.76,
         "2026-12-17": 1295.32,
         "2026-12-18": 1212.78,
         "2026-12-19": 1135.53,
@@ -1730,7 +1723,8 @@
         "2026-12-26": 329.62,
         "2026-12-27": 904.83,
         "2026-12-28": 709.05,
-        "2026-12-29": 461.6
+        "2026-12-29": 710.5,
+        "2026-12-30": 639.45
       },
       "wholesale": {
         "orders": 4,
@@ -1751,8 +1745,9 @@
       "excluded": {
         "orders": 24,
         "by_reason": {
+          "cancelled": 17,
           "promo": 1,
-          "zero": 23
+          "zero": 6
         },
         "samples": [
           {
@@ -1760,83 +1755,83 @@
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6715",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6714",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6713",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6712",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6711",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6710",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6709",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           }
         ]
       },
       "prior_period": {
         "window": {
-          "start": "2026-12-02",
-          "end": "2026-12-15",
-          "label": "Dec 2\u201315, 2026",
+          "start": "2026-12-03",
+          "end": "2026-12-16",
+          "label": "Dec 3\u201316, 2026",
           "days": 14
         },
         "kpis": {
-          "paid_orders": 149,
-          "paid_revenue": 15412.28,
-          "paid_revenue_net": 15275.38,
+          "paid_orders": 154,
+          "paid_revenue": 16085.66,
+          "paid_revenue_net": 15948.76,
           "wholesale_orders": 0,
           "wholesale_revenue": 0.0,
-          "total_ad_spend": 5204,
-          "blended_mer": 2.96,
-          "blended_mer_net": 2.94
+          "total_ad_spend": 5120,
+          "blended_mer": 3.14,
+          "blended_mer_net": 3.12
         },
         "wholesale": {
           "orders": 0,
@@ -1857,40 +1852,40 @@
       },
       "prior_month": {
         "window": {
-          "start": "2026-11-05",
-          "end": "2026-11-18",
-          "label": "Nov 5\u201318, 2026",
+          "start": "2026-11-06",
+          "end": "2026-11-19",
+          "label": "Nov 6\u201319, 2026",
           "days": 14
         },
         "kpis": {
-          "paid_orders": 112,
-          "paid_revenue": 13543.83,
-          "paid_revenue_net": 13273.71,
-          "wholesale_orders": 2,
-          "wholesale_revenue": 522.0,
-          "total_ad_spend": 3559,
-          "blended_mer": 3.8,
-          "blended_mer_net": 3.73
+          "paid_orders": 119,
+          "paid_revenue": 14357.25,
+          "paid_revenue_net": 14087.13,
+          "wholesale_orders": 3,
+          "wholesale_revenue": 1114.0,
+          "total_ad_spend": 3381,
+          "blended_mer": 4.25,
+          "blended_mer_net": 4.17
         },
         "wholesale": {
-          "orders": 2,
-          "revenue": 522.0,
-          "revenue_net": 522.0,
+          "orders": 3,
+          "revenue": 1114.0,
+          "revenue_net": 1114.0,
           "unit_economics": {
             "refunds_recorded": 0.0,
             "returns_adjusted_on_orders": 0.0,
             "shipping_collected_from_customer": 0.0,
-            "discounts": 596.0,
+            "discounts": 1188.0,
             "returnzap_exchange_orders": 0,
             "intl_ship_to_orders": 0,
-            "fulfilled_orders": 2,
+            "fulfilled_orders": 3,
             "fulfilled_pct": 100,
             "avg_shipping_collected": 0.0
           }
         }
       },
       "director_economics": {
-        "window_label": "Dec 16\u201329, 2026",
+        "window_label": "Dec 17\u201330, 2026",
         "returns_rollup": {
           "refund_return_orders": 0,
           "refund_returns_cash_completed": 0,
@@ -1905,35 +1900,35 @@
           "scope_note": "Refund RMAs: Shopify Return objects (ReturnZap). Exchanges: ReturnZap Exchanged tag. Cash out only after refund processed on order.",
           "shopify_returns_samples": []
         },
-        "mer_gross": 3.83,
-        "mer_net": 3.83,
-        "mer_after_exchange_cost": 3.81,
-        "store_after_exchange_cost": 13572.67,
-        "shopify_roas_blended": 2.09,
-        "halo_revenue": 6203.67,
-        "halo_orders": 53,
-        "halo_index": 1.74,
-        "ad_spend": 3559,
-        "store_revenue_gross": 13626.67,
-        "store_revenue_net": 13626.67,
+        "mer_gross": 3.73,
+        "mer_net": 3.73,
+        "mer_after_exchange_cost": 3.71,
+        "store_after_exchange_cost": 12556.31,
+        "shopify_roas_blended": 2.2,
+        "halo_revenue": 5166.31,
+        "halo_orders": 44,
+        "halo_index": 1.53,
+        "ad_spend": 3381,
+        "store_revenue_gross": 12610.31,
+        "store_revenue_net": 12610.31,
         "refunds_and_adjustments": 0.0,
         "refunds_recorded": 0.0,
-        "shipping_collected": 1662.46,
-        "discounts": 923.19,
+        "shipping_collected": 1560.0,
+        "discounts": 875.09,
         "returnzap_exchanges": 6,
         "returnzap_status": "shopify_tags_only",
         "returnzap_note": "Exchanges: Shopify tag ReturnZap Exchanged. Refund RMAs: Shopify Return in progress / refund $. ReturnZap API not wired.",
         "intl_ship_to_orders": 4,
-        "fulfilled_pct": 98,
+        "fulfilled_pct": 99,
         "modeled_cogs_pct": 0.38,
         "modeled_fulfillment_per_order": 9.0,
-        "estimated_contribution": 3746.54,
-        "contribution_mer": 1.05,
+        "estimated_contribution": 3375.39,
+        "contribution_mer": 1.0,
         "model_disclaimer": "Modeled contribution only \u2014 replace with Xero COGS + actual 3PL when available",
         "strategy_lines": [
-          "MER 3.83\u00d7 \u2014 total store supports ad spend; watch modeled contribution before scaling.",
-          "Halo ~$6,204 (53 orders) not ad-tagged \u2014 likely organic/direct/email; MER includes this.",
-          "Tagged Shopify ROAS 2.09\u00d7 \u2014 measurable ads at/above gate."
+          "MER 3.73\u00d7 \u2014 total store supports ad spend; watch modeled contribution before scaling.",
+          "Halo ~$5,166 (44 orders) not ad-tagged \u2014 likely organic/direct/email; MER includes this.",
+          "Tagged Shopify ROAS 2.2\u00d7 \u2014 measurable ads at/above gate."
         ]
       }
     },
@@ -1942,19 +1937,19 @@
         "Meta": {
           "status": "ok",
           "source": "meta_graph_api",
-          "pulled_at": "2026-12-29T21:00:23.541573-05:00",
-          "window_end": "2026-12-29"
+          "pulled_at": "2026-12-30T14:47:23.657456-05:00",
+          "window_end": "2026-12-30"
         },
         "Google": {
           "status": "ok",
           "source": "ga4_ad_cost",
-          "pulled_at": "2026-12-29T21:00:23.541573-05:00",
-          "window_end": "2026-12-29"
+          "pulled_at": "2026-12-30T14:47:23.657456-05:00",
+          "window_end": "2026-12-30"
         },
         "Pinterest": {
           "status": "ok",
           "source": "blend_manual",
-          "window_end": "2026-12-29",
+          "window_end": "2026-12-30",
           "note": "manual, via Blend, Dec 2 \u00b7 spend covers 2026-09-25\u20132026-12-02"
         }
       },
@@ -1962,44 +1957,44 @@
         "Pinterest": "Pinterest API: Authentication failed."
       },
       "window": {
-        "start": "2026-11-30",
-        "end": "2026-12-29",
-        "label": "Nov 30 \u2013 Dec 29, 2026",
+        "start": "2026-12-01",
+        "end": "2026-12-30",
+        "label": "Dec 1\u201330, 2026",
         "days": 30,
         "mode": "rolling",
         "through": "today",
-        "prior_start": "2026-10-31",
-        "prior_end": "2026-11-29",
-        "prior_label": "Oct 31 \u2013 Nov 29, 2026",
-        "month_start": "2026-10-04",
-        "month_end": "2026-11-02",
-        "month_label": "Oct 4 \u2013 Nov 2, 2026"
+        "prior_start": "2026-11-01",
+        "prior_end": "2026-11-30",
+        "prior_label": "Nov 1\u201330, 2026",
+        "month_start": "2026-10-05",
+        "month_end": "2026-11-03",
+        "month_label": "Oct 5 \u2013 Nov 3, 2026"
       },
       "kpis": {
         "paid_orders": 217,
-        "paid_revenue": 23383.32,
-        "paid_revenue_net": 23246.42,
+        "paid_revenue": 22875.76,
+        "paid_revenue_net": 22738.86,
         "returns_adjusted": 136.9,
         "wholesale_orders": 4,
         "wholesale_revenue": 0.0,
         "wholesale_revenue_net": 0.0,
-        "total_ad_spend": 9725,
-        "blended_mer": 2.4,
-        "blended_mer_net": 2.39,
-        "cpa_blended": 44.82,
-        "aov": 107.76,
-        "aov_net": 107.13,
+        "total_ad_spend": 9380,
+        "blended_mer": 2.44,
+        "blended_mer_net": 2.42,
+        "cpa_blended": 43.22,
+        "aov": 105.42,
+        "aov_net": 104.79,
         "spend_estimated": false,
         "unit_economics": {
           "refunds_recorded": 0.0,
           "returns_adjusted_on_orders": 136.9,
-          "shipping_collected_from_customer": 2672.08,
-          "discounts": 1446.95,
+          "shipping_collected_from_customer": 2632.18,
+          "discounts": 1093.39,
           "returnzap_exchange_orders": 0,
-          "intl_ship_to_orders": 6,
-          "fulfilled_orders": 215,
-          "fulfilled_pct": 99,
-          "avg_shipping_collected": 12.31
+          "intl_ship_to_orders": 5,
+          "fulfilled_orders": 216,
+          "fulfilled_pct": 100,
+          "avg_shipping_collected": 12.13
         },
         "returns_rollup": {
           "refund_return_orders": 2,
@@ -2019,58 +2014,58 @@
       "channels": [
         {
           "name": "Meta",
-          "spend": 4736.81,
-          "spend_last": 6965.93,
-          "shopify_orders": 37,
-          "shopify_orders_last": 72,
-          "shopify_revenue": 4069,
-          "shopify_revenue_last": 7659,
-          "shopify_roas": 0.86,
-          "shopify_roas_last": 1.1,
-          "shopify_cpa": 128.02,
-          "platform_purchases": 100,
-          "platform_revenue": 10322.84,
-          "platform_roas": 2.18,
+          "spend": 4653.34,
+          "spend_last": 6990.13,
+          "shopify_orders": 40,
+          "shopify_orders_last": 68,
+          "shopify_revenue": 4401,
+          "shopify_revenue_last": 7300,
+          "shopify_roas": 0.95,
+          "shopify_roas_last": 1.04,
+          "shopify_cpa": 116.33,
+          "platform_purchases": 98,
+          "platform_revenue": 10058.34,
+          "platform_roas": 2.16,
           "status": "pull_back",
           "interpretation": "",
-          "spend_month": 7021.12,
-          "shopify_orders_month": 69,
-          "shopify_revenue_month": 6849,
-          "shopify_revenue_net": 4069,
-          "shopify_revenue_net_last": 7315,
-          "shopify_revenue_net_month": 6453,
-          "shopify_roas_month": 0.98,
-          "shopify_roas_net": 0.86,
+          "spend_month": 6975.76,
+          "shopify_orders_month": 68,
+          "shopify_revenue_month": 6687,
+          "shopify_revenue_net": 4401,
+          "shopify_revenue_net_last": 6956,
+          "shopify_revenue_net_month": 6291,
+          "shopify_roas_month": 0.96,
+          "shopify_roas_net": 0.95,
           "spend_source": "live",
-          "impressions": 157702,
-          "clicks": 5358,
-          "ctr": 3.3975,
-          "cpc": 0.88
+          "impressions": 157014,
+          "clicks": 5330,
+          "ctr": 3.3946,
+          "cpc": 0.87
         },
         {
           "name": "Google PMax",
-          "spend": 4929.48,
-          "spend_last": 3161.25,
+          "spend": 4686.47,
+          "spend_last": 3403.32,
           "shopify_orders": 91,
-          "shopify_orders_last": 52,
-          "shopify_revenue": 8927,
-          "shopify_revenue_last": 5572,
-          "shopify_roas": 1.81,
-          "shopify_roas_last": 1.76,
-          "shopify_cpa": 54.17,
-          "platform_purchases": 105,
-          "platform_revenue": 8941.2,
-          "platform_roas": 1.81,
+          "shopify_orders_last": 56,
+          "shopify_revenue": 8826,
+          "shopify_revenue_last": 6063,
+          "shopify_roas": 1.88,
+          "shopify_roas_last": 1.78,
+          "shopify_cpa": 51.5,
+          "platform_purchases": 102,
+          "platform_revenue": 8719.2,
+          "platform_roas": 1.86,
           "status": "watch",
           "interpretation": "",
-          "spend_month": 2485.73,
+          "spend_month": 2578.3,
           "shopify_orders_month": 47,
           "shopify_revenue_month": 4449,
-          "shopify_revenue_net": 8865,
-          "shopify_revenue_net_last": 5498,
+          "shopify_revenue_net": 8763,
+          "shopify_revenue_net_last": 5989,
           "shopify_revenue_net_month": 4375,
-          "shopify_roas_month": 1.79,
-          "shopify_roas_net": 1.8,
+          "shopify_roas_month": 1.73,
+          "shopify_roas_net": 1.87,
           "spend_source": "live",
           "impressions": null,
           "clicks": null,
@@ -2079,24 +2074,24 @@
         },
         {
           "name": "Pinterest",
-          "spend": 59.04,
-          "spend_last": 521.74,
-          "shopify_orders": 0,
+          "spend": 39.88,
+          "spend_last": 514.3,
+          "shopify_orders": 1,
           "shopify_orders_last": 3,
-          "shopify_revenue": 0,
+          "shopify_revenue": 84,
           "shopify_revenue_last": 308,
           "shopify_roas": null,
-          "shopify_roas_last": 0.59,
-          "shopify_cpa": null,
+          "shopify_roas_last": 0.6,
+          "shopify_cpa": 39.88,
           "platform_purchases": 0,
           "platform_revenue": 0,
           "platform_roas": 0,
           "status": "watch",
           "interpretation": "",
-          "spend_month": 707.02,
+          "spend_month": 716.74,
           "shopify_orders_month": 4,
           "shopify_revenue_month": 336,
-          "shopify_revenue_net": 0,
+          "shopify_revenue_net": 84,
           "shopify_revenue_net_last": 308,
           "shopify_revenue_net_month": 336,
           "shopify_roas_month": 0.47,
@@ -2111,8 +2106,7 @@
         }
       ],
       "daily_orders": {
-        "2026-12-07": 4,
-        "2026-12-08": 13,
+        "2026-12-08": 8,
         "2026-12-09": 7,
         "2026-12-10": 15,
         "2026-12-11": 11,
@@ -2133,11 +2127,11 @@
         "2026-12-26": 4,
         "2026-12-27": 10,
         "2026-12-28": 7,
-        "2026-12-29": 4
+        "2026-12-29": 6,
+        "2026-12-30": 7
       },
       "daily_revenue": {
-        "2026-12-07": 743.23,
-        "2026-12-08": 1368.08,
+        "2026-12-08": 715.4,
         "2026-12-09": 910.7,
         "2026-12-10": 1467.2,
         "2026-12-11": 945.22,
@@ -2158,11 +2152,11 @@
         "2026-12-26": 329.62,
         "2026-12-27": 904.83,
         "2026-12-28": 709.05,
-        "2026-12-29": 461.6
+        "2026-12-29": 710.5,
+        "2026-12-30": 639.45
       },
       "daily_revenue_net": {
-        "2026-12-07": 743.23,
-        "2026-12-08": 1231.18,
+        "2026-12-08": 578.5,
         "2026-12-09": 910.7,
         "2026-12-10": 1467.2,
         "2026-12-11": 945.22,
@@ -2183,7 +2177,8 @@
         "2026-12-26": 329.62,
         "2026-12-27": 904.83,
         "2026-12-28": 709.05,
-        "2026-12-29": 461.6
+        "2026-12-29": 710.5,
+        "2026-12-30": 639.45
       },
       "wholesale": {
         "orders": 4,
@@ -2204,9 +2199,10 @@
       "excluded": {
         "orders": 29,
         "by_reason": {
+          "cancelled": 17,
           "exchange": 1,
           "promo": 1,
-          "zero": 27
+          "zero": 10
         },
         "samples": [
           {
@@ -2222,75 +2218,75 @@
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6715",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6714",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6713",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6712",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6711",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           },
           {
             "name": "#6710",
             "created_at": "2026-12-28",
             "total_price": 0.0,
             "financial_status": "paid",
-            "cancelled_at": false,
-            "reason": "zero"
+            "cancelled_at": true,
+            "reason": "cancelled"
           }
         ]
       },
       "prior_period": {
         "window": {
-          "start": "2026-10-31",
-          "end": "2026-11-29",
-          "label": "Oct 31 \u2013 Nov 29, 2026",
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "label": "Nov 1\u201330, 2026",
           "days": 30
         },
         "kpis": {
-          "paid_orders": 225,
-          "paid_revenue": 26645.0,
-          "paid_revenue_net": 25941.98,
+          "paid_orders": 227,
+          "paid_revenue": 26903.95,
+          "paid_revenue_net": 26200.93,
           "wholesale_orders": 3,
           "wholesale_revenue": 1114.0,
-          "total_ad_spend": 10649,
-          "blended_mer": 2.5,
-          "blended_mer_net": 2.44
+          "total_ad_spend": 10908,
+          "blended_mer": 2.47,
+          "blended_mer_net": 2.4
         },
         "wholesale": {
           "orders": 3,
@@ -2311,20 +2307,20 @@
       },
       "prior_month": {
         "window": {
-          "start": "2026-10-04",
-          "end": "2026-11-02",
-          "label": "Oct 4 \u2013 Nov 2, 2026",
+          "start": "2026-10-05",
+          "end": "2026-11-03",
+          "label": "Oct 5 \u2013 Nov 3, 2026",
           "days": 30
         },
         "kpis": {
           "paid_orders": 184,
-          "paid_revenue": 19105.47,
-          "paid_revenue_net": 18236.07,
+          "paid_revenue": 19104.87,
+          "paid_revenue_net": 18235.47,
           "wholesale_orders": 1,
           "wholesale_revenue": 374.0,
-          "total_ad_spend": 9725,
-          "blended_mer": 1.96,
-          "blended_mer_net": 1.88
+          "total_ad_spend": 9380,
+          "blended_mer": 2.04,
+          "blended_mer_net": 1.94
         },
         "wholesale": {
           "orders": 1,
@@ -2344,7 +2340,7 @@
         }
       },
       "director_economics": {
-        "window_label": "Nov 30 \u2013 Dec 29, 2026",
+        "window_label": "Dec 1\u201330, 2026",
         "returns_rollup": {
           "refund_return_orders": 2,
           "refund_returns_cash_completed": 2,
@@ -2359,43 +2355,43 @@
           "scope_note": "Refund RMAs: Shopify Return objects (ReturnZap). Exchanges: ReturnZap Exchanged tag. Cash out only after refund processed on order.",
           "shopify_returns_samples": []
         },
-        "mer_gross": 2.4,
-        "mer_net": 2.39,
-        "mer_after_exchange_cost": 2.38,
-        "store_after_exchange_cost": 23165.42,
-        "shopify_roas_blended": 1.34,
-        "halo_revenue": 10387.32,
-        "halo_orders": 89,
-        "halo_index": 1.07,
-        "ad_spend": 9725,
-        "store_revenue_gross": 23383.32,
-        "store_revenue_net": 23246.42,
+        "mer_gross": 2.44,
+        "mer_net": 2.42,
+        "mer_after_exchange_cost": 2.42,
+        "store_after_exchange_cost": 22657.86,
+        "shopify_roas_blended": 1.42,
+        "halo_revenue": 9564.76,
+        "halo_orders": 85,
+        "halo_index": 1.02,
+        "ad_spend": 9380,
+        "store_revenue_gross": 22875.76,
+        "store_revenue_net": 22738.86,
         "refunds_and_adjustments": 136.9,
         "refunds_recorded": 0.0,
-        "shipping_collected": 2672.08,
-        "discounts": 1446.95,
+        "shipping_collected": 2632.18,
+        "discounts": 1093.39,
         "returnzap_exchanges": 9,
         "returnzap_status": "shopify_tags_only",
         "returnzap_note": "Exchanges: Shopify tag ReturnZap Exchanged. Refund RMAs: Shopify Return in progress / refund $. ReturnZap API not wired.",
-        "intl_ship_to_orders": 6,
-        "fulfilled_pct": 99,
+        "intl_ship_to_orders": 5,
+        "fulfilled_pct": 100,
         "modeled_cogs_pct": 0.38,
         "modeled_fulfillment_per_order": 9.0,
-        "estimated_contribution": 2734.78,
-        "contribution_mer": 0.28,
+        "estimated_contribution": 2765.09,
+        "contribution_mer": 0.29,
         "model_disclaimer": "Modeled contribution only \u2014 replace with Xero COGS + actual 3PL when available",
         "strategy_lines": [
-          "MER 2.4\u00d7 \u2014 acceptable; improve tagged Shopify ROAS or reduce waste (Pinterest / dead intl).",
-          "Halo ~$10,387 (89 orders) not ad-tagged \u2014 likely organic/direct/email; MER includes this.",
-          "Tagged Shopify ROAS 1.34\u00d7 \u2014 measurable ads below gate; do not trust Meta purchase counts alone."
+          "MER 2.44\u00d7 \u2014 acceptable; improve tagged Shopify ROAS or reduce waste (Pinterest / dead intl).",
+          "Halo ~$9,565 (85 orders) not ad-tagged \u2014 likely organic/direct/email; MER includes this.",
+          "Tagged Shopify ROAS 1.42\u00d7 \u2014 measurable ads below gate; do not trust Meta purchase counts alone."
         ]
       }
     }
   },
   "ad_spend_window": {
-    "start": "2026-11-30",
-    "end": "2026-12-29",
-    "label": "Nov 30 \u2013 Dec 29, 2026"
+    "start": "2026-12-01",
+    "end": "2026-12-30",
+    "label": "Dec 1\u201330, 2026"
   },
   "wholesale": {
     "orders": 4,
@@ -2416,9 +2412,10 @@
   "excluded": {
     "orders": 29,
     "by_reason": {
+      "cancelled": 17,
       "exchange": 1,
       "promo": 1,
-      "zero": 27
+      "zero": 10
     },
     "samples": [
       {
@@ -2434,56 +2431,56 @@
         "created_at": "2026-12-28",
         "total_price": 0.0,
         "financial_status": "paid",
-        "cancelled_at": false,
-        "reason": "zero"
+        "cancelled_at": true,
+        "reason": "cancelled"
       },
       {
         "name": "#6715",
         "created_at": "2026-12-28",
         "total_price": 0.0,
         "financial_status": "paid",
-        "cancelled_at": false,
-        "reason": "zero"
+        "cancelled_at": true,
+        "reason": "cancelled"
       },
       {
         "name": "#6714",
         "created_at": "2026-12-28",
         "total_price": 0.0,
         "financial_status": "paid",
-        "cancelled_at": false,
-        "reason": "zero"
+        "cancelled_at": true,
+        "reason": "cancelled"
       },
       {
         "name": "#6713",
         "created_at": "2026-12-28",
         "total_price": 0.0,
         "financial_status": "paid",
-        "cancelled_at": false,
-        "reason": "zero"
+        "cancelled_at": true,
+        "reason": "cancelled"
       },
       {
         "name": "#6712",
         "created_at": "2026-12-28",
         "total_price": 0.0,
         "financial_status": "paid",
-        "cancelled_at": false,
-        "reason": "zero"
+        "cancelled_at": true,
+        "reason": "cancelled"
       },
       {
         "name": "#6711",
         "created_at": "2026-12-28",
         "total_price": 0.0,
         "financial_status": "paid",
-        "cancelled_at": false,
-        "reason": "zero"
+        "cancelled_at": true,
+        "reason": "cancelled"
       },
       {
         "name": "#6710",
         "created_at": "2026-12-28",
         "total_price": 0.0,
         "financial_status": "paid",
-        "cancelled_at": false,
-        "reason": "zero"
+        "cancelled_at": true,
+        "reason": "cancelled"
       }
     ]
   },
@@ -2558,7 +2555,7 @@
     },
     "headline": "Total store flat (125 orders). US \u22127 orders \u00b7 Intl +7. Intl Meta ~$568 \u2192 9 platform / 6 Shopify UTM purch.",
     "efficiency_actions": [
-      "Shopify ROAS 0.86\u00d7 \u2014 below 1.5\u00d7 gate. Hold blanket raises; Meta recommends Prospecting $100\u2192$172 \u2014 fund from Creative Test trims only.",
+      "Shopify ROAS 0.95\u00d7 \u2014 below 1.5\u00d7 gate. Hold blanket raises; Meta recommends Prospecting $100\u2192$172 \u2014 fund from Creative Test trims only.",
       "International test: about 14 days per country (default). Pause at $100 spend or day 14 with zero Shopify orders to that country \u2014 unless signals are clearly weak earlier (pause sooner) or clearly strong (keep or scale before day 14). Judge on Shopify orders only, not what Meta reports. International budget is extra only \u2014 do not cut United States spend.",
       "Pause Italy intl ad set ($139 \u00b7 0 purch).",
       "Keep AU + CA + UAE \u2014 purchases and ROAS above kill threshold.",
@@ -2568,26 +2565,26 @@
   },
   "action_rollup": {
     "title": "Action rollup",
-    "period": "Nov 30 \u2013 Dec 29, 2026",
+    "period": "Dec 1\u201330, 2026",
     "zaki_confirm": "Zaki \u2014 reply yes/no on each item below, or note what you'd change.",
     "hit_list": [
-      "DTC store 217 orders \u00b7 $23,383 (-12% vs Oct 31 \u2013 Nov 29, 2026). Wholesale 4 orders \u00b7 $0 \u2014 not in DTC totals.",
-      "Google PMax \u00b7 Shopify ROAS 1.81\u00d7 on $8,927 \u2014 best paid channel.",
-      "Meta \u00b7 37 Shopify UTM orders \u00b7 ROAS 0.86\u00d7 (platform claims 100 purch).",
-      "Pinterest \u00b7 0 Shopify orders \u00b7 $59 spend."
+      "DTC store 217 orders \u00b7 $22,876 (-15% vs Nov 1\u201330, 2026). Wholesale 4 orders \u00b7 $0 \u2014 not in DTC totals.",
+      "Google PMax \u00b7 Shopify ROAS 1.88\u00d7 on $8,826 \u2014 best paid channel.",
+      "Meta \u00b7 40 Shopify UTM orders \u00b7 ROAS 0.95\u00d7 (platform claims 98 purch).",
+      "Pinterest \u00b7 1 Shopify orders \u00b7 $40 spend."
     ],
     "intl_test_rules": "International test: about 14 days per country (default). Pause at $100 spend or day 14 with zero Shopify orders to that country \u2014 unless signals are clearly weak earlier (pause sooner) or clearly strong (keep or scale before day 14). Judge on Shopify orders only, not what Meta reports. International budget is extra only \u2014 do not cut United States spend.",
     "top_line": {
-      "ad_revenue": 12996,
-      "ad_spend": 9725,
-      "ad_revenue_delta_pct": -4,
-      "ad_spend_delta_pct": -9,
-      "net": 3271,
-      "net_delta_pct": 13,
-      "ad_roas": 1.34,
-      "total_roas": 2.4,
-      "total_roas_net": 2.39,
-      "total_roas_after_exchange_cost": 2.38,
+      "ad_revenue": 13311,
+      "ad_spend": 9380,
+      "ad_revenue_delta_pct": -3,
+      "ad_spend_delta_pct": -14,
+      "net": 3931,
+      "net_delta_pct": 42,
+      "ad_roas": 1.42,
+      "total_roas": 2.44,
+      "total_roas_net": 2.42,
+      "total_roas_after_exchange_cost": 2.42,
       "returns": {
         "refund_return_orders": 2,
         "refund_returns_cash_completed": 2,
@@ -2602,23 +2599,23 @@
         "scope_note": "Refund RMAs: Shopify Return objects (ReturnZap). Exchanges: ReturnZap Exchanged tag. Cash out only after refund processed on order.",
         "shopify_returns_samples": []
       },
-      "ad_orders": 128,
-      "store_revenue": 23383,
+      "ad_orders": 132,
+      "store_revenue": 22876,
       "store_orders": 217,
-      "store_revenue_delta_pct": -12,
-      "unattributed_revenue": 10387,
-      "unattributed_orders": 89
+      "store_revenue_delta_pct": -15,
+      "unattributed_revenue": 9565,
+      "unattributed_orders": 85
     },
     "headline": "Total store flat (125 orders). US \u22127 orders \u00b7 Intl +7. Intl Meta ~$568 \u2192 9 platform / 6 Shopify UTM purch.",
     "items": [
       {
         "lane": "US Meta",
-        "action": "Shopify ROAS 0.86\u00d7 \u2014 below 1.5\u00d7 gate. Hold blanket raises; Meta recommends Prospecting $100\u2192$172 \u2014 fund from Creative Test trims only.",
+        "action": "Shopify ROAS 0.95\u00d7 \u2014 below 1.5\u00d7 gate. Hold blanket raises; Meta recommends Prospecting $100\u2192$172 \u2014 fund from Creative Test trims only.",
         "owner": "Zaki"
       },
       {
         "lane": "Google",
-        "action": "Keep PMax running \u2014 1.81\u00d7 Shopify ROAS on $4,929",
+        "action": "Keep PMax running \u2014 1.88\u00d7 Shopify ROAS on $4,686",
         "owner": "Zaki"
       },
       {
@@ -2638,7 +2635,7 @@
       },
       {
         "lane": "Pinterest",
-        "action": "Decision needed: 0.0\u00d7 Shopify ROAS \u00b7 0 order on $59 \u2014 hold Shopping ~$10/day 1 more week or pause. Zaki has no Pinterest access; Andrew/Stefanie call.",
+        "action": "Decision needed: 0.0\u00d7 Shopify ROAS \u00b7 1 order on $40 \u2014 hold Shopping ~$10/day 1 more week or pause. Zaki has no Pinterest access; Andrew/Stefanie call.",
         "owner": "Andrew"
       },
       {
@@ -2663,13 +2660,13 @@
       },
       {
         "lane": "Attribution",
-        "action": "Meta platform 100 purch vs 37 Shopify UTM \u2014 judge on Shopify only",
+        "action": "Meta platform 98 purch vs 40 Shopify UTM \u2014 judge on Shopify only",
         "owner": "Andrew"
       }
     ]
   },
   "director_economics": {
-    "window_label": "Nov 30 \u2013 Dec 29, 2026",
+    "window_label": "Dec 1\u201330, 2026",
     "returns_rollup": {
       "refund_return_orders": 2,
       "refund_returns_cash_completed": 2,
@@ -2684,41 +2681,41 @@
       "scope_note": "Refund RMAs: Shopify Return objects (ReturnZap). Exchanges: ReturnZap Exchanged tag. Cash out only after refund processed on order.",
       "shopify_returns_samples": []
     },
-    "mer_gross": 2.4,
-    "mer_net": 2.39,
-    "mer_after_exchange_cost": 2.38,
-    "store_after_exchange_cost": 23165.42,
-    "shopify_roas_blended": 1.34,
-    "halo_revenue": 10387.32,
-    "halo_orders": 89,
-    "halo_index": 1.07,
-    "ad_spend": 9725,
-    "store_revenue_gross": 23383.32,
-    "store_revenue_net": 23246.42,
+    "mer_gross": 2.44,
+    "mer_net": 2.42,
+    "mer_after_exchange_cost": 2.42,
+    "store_after_exchange_cost": 22657.86,
+    "shopify_roas_blended": 1.42,
+    "halo_revenue": 9564.76,
+    "halo_orders": 85,
+    "halo_index": 1.02,
+    "ad_spend": 9380,
+    "store_revenue_gross": 22875.76,
+    "store_revenue_net": 22738.86,
     "refunds_and_adjustments": 136.9,
     "refunds_recorded": 0.0,
-    "shipping_collected": 2672.08,
-    "discounts": 1446.95,
+    "shipping_collected": 2632.18,
+    "discounts": 1093.39,
     "returnzap_exchanges": 9,
     "returnzap_status": "shopify_tags_only",
     "returnzap_note": "Exchanges: Shopify tag ReturnZap Exchanged. Refund RMAs: Shopify Return in progress / refund $. ReturnZap API not wired.",
-    "intl_ship_to_orders": 6,
-    "fulfilled_pct": 99,
+    "intl_ship_to_orders": 5,
+    "fulfilled_pct": 100,
     "modeled_cogs_pct": 0.38,
     "modeled_fulfillment_per_order": 9.0,
-    "estimated_contribution": 2734.78,
-    "contribution_mer": 0.28,
+    "estimated_contribution": 2765.09,
+    "contribution_mer": 0.29,
     "model_disclaimer": "Modeled contribution only \u2014 replace with Xero COGS + actual 3PL when available",
     "strategy_lines": [
-      "MER 2.4\u00d7 \u2014 acceptable; improve tagged Shopify ROAS or reduce waste (Pinterest / dead intl).",
-      "Halo ~$10,387 (89 orders) not ad-tagged \u2014 likely organic/direct/email; MER includes this.",
-      "Tagged Shopify ROAS 1.34\u00d7 \u2014 measurable ads below gate; do not trust Meta purchase counts alone."
+      "MER 2.44\u00d7 \u2014 acceptable; improve tagged Shopify ROAS or reduce waste (Pinterest / dead intl).",
+      "Halo ~$9,565 (85 orders) not ad-tagged \u2014 likely organic/direct/email; MER includes this.",
+      "Tagged Shopify ROAS 1.42\u00d7 \u2014 measurable ads below gate; do not trust Meta purchase counts alone."
     ]
   },
   "meta_halo_trend": {
-    "generated_at": "2026-12-29T21:01:58.894040-05:00",
+    "generated_at": "2026-12-30T14:48:05.289757-05:00",
     "start": "2026-06-01",
-    "end": "2026-12-29",
+    "end": "2026-12-30",
     "weeks": [
       {
         "week_start": "2026-06-01",
@@ -3474,13 +3471,13 @@
         "week_start": "2026-12-28",
         "week_end": "2027-01-03",
         "label": "Dec 28\u201303, 2027",
-        "meta_spend": 264.42,
-        "meta_orders": 3,
-        "meta_revenue": 325.85,
-        "meta_roas": 1.23,
-        "meta_orders_per_day": 0.43,
-        "google_paid_orders": 4,
-        "google_paid_revenue": 395.0,
+        "meta_spend": 375.51,
+        "meta_orders": 8,
+        "meta_revenue": 826.6,
+        "meta_roas": 2.2,
+        "meta_orders_per_day": 1.14,
+        "google_paid_orders": 7,
+        "google_paid_revenue": 698.65,
         "organic_search_orders": 1,
         "organic_search_revenue": 83.95,
         "direct_orders": 2,
@@ -3489,37 +3486,37 @@
         "organic_social_revenue": 0,
         "email_orders": 0,
         "email_revenue": 0,
-        "other_orders": 1,
-        "other_revenue": 146.15,
-        "organic_halo_revenue": 844.8,
-        "organic_halo_orders": 8,
+        "other_orders": 2,
+        "other_revenue": 230.1,
+        "organic_halo_revenue": 1232.4,
+        "organic_halo_orders": 12,
         "meta_week": "bad"
       }
     ],
     "stats": {
-      "corr_meta_spend_organic_halo_lag0": 0.07,
-      "corr_meta_spend_organic_halo_lag1": -0.31,
-      "corr_meta_revenue_organic_halo_lag0": 0.09,
-      "corr_meta_spend_direct_lag0": 0.27,
-      "corr_meta_spend_organic_search_lag0": 0.13,
-      "organic_halo_revenue_per_meta_dollar": 0.205,
+      "corr_meta_spend_organic_halo_lag0": 0.01,
+      "corr_meta_spend_organic_halo_lag1": -0.32,
+      "corr_meta_revenue_organic_halo_lag0": 0.01,
+      "corr_meta_spend_direct_lag0": 0.26,
+      "corr_meta_spend_organic_search_lag0": 0.12,
+      "organic_halo_revenue_per_meta_dollar": 0.045,
       "weeks_count": 31,
       "good_weeks": 11,
       "bad_weeks": 20,
       "avg_organic_halo_good": 4541.0,
-      "avg_organic_halo_bad": 4655.0
+      "avg_organic_halo_bad": 4675.0
     },
     "findings": [
-      "Since Jun 2026 (31 Mon\u2013Sun weeks): Meta spend vs organic halo revenue correlates weakly (lag-0 r\u22480.07, lag-1 r\u2248-0.31) \u2014 moves together sometimes, not lockstep.",
-      "Meta-attributed Shopify sales track halo better than spend alone (lag-0 r\u22480.09). Good Meta weeks avg ~$4541.0 organic halo vs ~$4655.0 on bad weeks.",
-      "Rule-of-thumb from weekly data: ~$0.205 organic halo Shopify $ per $1 Meta spend (non-causal; includes Oct partial week)."
+      "Since Jun 2026 (31 Mon\u2013Sun weeks): Meta spend vs organic halo revenue correlates weakly (lag-0 r\u22480.01, lag-1 r\u2248-0.32) \u2014 moves together sometimes, not lockstep.",
+      "Meta-attributed Shopify sales track halo better than spend alone (lag-0 r\u22480.01). Good Meta weeks avg ~$4541.0 organic halo vs ~$4675.0 on bad weeks.",
+      "Rule-of-thumb from weekly data: ~$0.045 organic halo Shopify $ per $1 Meta spend (non-causal; includes Oct partial week)."
     ]
   },
   "meta_shopify_attribution_7d": {
     "window": {
-      "start": "2026-12-23",
-      "end": "2026-12-29",
-      "label": "Dec 23 \u2013 Dec 29, 2026",
+      "start": "2026-12-24",
+      "end": "2026-12-30",
+      "label": "Dec 24 \u2013 Dec 30, 2026",
       "days": 7
     },
     "attribution": "shopify_last_visit_utm",
@@ -3528,28 +3525,30 @@
         "shopify_utm_campaign": "Barreletix | Prospecting | CBO | US | May",
         "campaign_label": "Prospecting",
         "meta_campaign_name": "Barreletix | Prospecting | CBO | US | May",
-        "meta_spend": 339.78,
-        "shopify_orders": 5,
-        "shopify_revenue": 567.75,
-        "shopify_roas": 1.67,
+        "meta_spend": 324.5,
+        "shopify_orders": 7,
+        "shopify_revenue": 816.65,
+        "shopify_roas": 2.52,
         "order_names": [
-          "#6659",
           "#6674",
           "#6685",
           "#6692",
-          "#6719"
+          "#6719",
+          "#6723",
+          "#6725",
+          "#6730"
         ],
-        "first_shopify_order_date": "2026-12-24",
-        "last_shopify_order_date": "2026-12-29"
+        "first_shopify_order_date": "2026-12-25",
+        "last_shopify_order_date": "2026-12-30"
       },
       {
         "shopify_utm_campaign": "BAR | Creative Test | Broad | US",
         "campaign_label": "Creative Test",
         "meta_campaign_name": "BAR | Creative Test | Broad | US",
-        "meta_spend": 271.96,
+        "meta_spend": 264.95,
         "shopify_orders": 2,
         "shopify_revenue": 156.8,
-        "shopify_roas": 0.58,
+        "shopify_roas": 0.59,
         "order_names": [
           "#6675",
           "#6688"
@@ -3561,24 +3560,25 @@
         "shopify_utm_campaign": "BAR | Retargeting | US | Nov 2026",
         "campaign_label": "Retargeting",
         "meta_campaign_name": "BAR | Retargeting | US | Nov 2026",
-        "meta_spend": 233.7,
-        "shopify_orders": 1,
-        "shopify_revenue": 83.95,
-        "shopify_roas": 0.36,
+        "meta_spend": 227.44,
+        "shopify_orders": 2,
+        "shopify_revenue": 167.9,
+        "shopify_roas": 0.74,
         "order_names": [
-          "#6657"
+          "#6724",
+          "#6728"
         ],
-        "first_shopify_order_date": "2026-12-23",
-        "last_shopify_order_date": "2026-12-23"
+        "first_shopify_order_date": "2026-12-30",
+        "last_shopify_order_date": "2026-12-30"
       },
       {
         "shopify_utm_campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
         "campaign_label": "Two-Pair Offer Test",
         "meta_campaign_name": "BAR | Two-Pair Offer Test | US | Nov 2026",
-        "meta_spend": 140.11,
+        "meta_spend": 134.13,
         "shopify_orders": 1,
         "shopify_revenue": 83.95,
-        "shopify_roas": 0.6,
+        "shopify_roas": 0.63,
         "order_names": [
           "#6681"
         ],
@@ -3592,30 +3592,18 @@
         "shopify_utm_content": "IG Reel | Organic Winner 5.01x | Prospecting | Nov 18 2026",
         "meta_campaign_name": "Barreletix | Prospecting | CBO | US | May",
         "meta_ad_name": "IG Reel | Organic Winner 5.01x | Prospecting | Nov 18 2026",
-        "meta_spend": 339.78,
-        "shopify_orders": 5,
-        "shopify_revenue": 567.75,
-        "shopify_roas": 1.67,
+        "meta_spend": 324.5,
+        "shopify_orders": 7,
+        "shopify_revenue": 816.65,
+        "shopify_roas": 2.52,
         "order_names": [
-          "#6659",
           "#6674",
           "#6685",
           "#6692",
-          "#6719"
-        ]
-      },
-      {
-        "shopify_utm_campaign": "BAR | Creative Test | Broad | US",
-        "shopify_utm_content": "Video | Your Pilates Grip Upgrade | Reformer | Dec 2026",
-        "meta_campaign_name": "BAR | Creative Test | Broad | US",
-        "meta_ad_name": "Video | Your Pilates Grip Upgrade | Reformer | Dec 2026",
-        "meta_spend": 271.96,
-        "shopify_orders": 2,
-        "shopify_revenue": 156.8,
-        "shopify_roas": 0.58,
-        "order_names": [
-          "#6675",
-          "#6688"
+          "#6719",
+          "#6723",
+          "#6725",
+          "#6730"
         ]
       },
       {
@@ -3623,12 +3611,27 @@
         "shopify_utm_content": "RT | Upgrade Your Grip | Video | Nov 2026",
         "meta_campaign_name": "BAR | Retargeting | US | Nov 2026",
         "meta_ad_name": "RT | Upgrade Your Grip | Video | Nov 2026",
-        "meta_spend": 187.71,
-        "shopify_orders": 1,
-        "shopify_revenue": 83.95,
-        "shopify_roas": 0.45,
+        "meta_spend": 184.75,
+        "shopify_orders": 2,
+        "shopify_revenue": 167.9,
+        "shopify_roas": 0.91,
         "order_names": [
-          "#6657"
+          "#6724",
+          "#6728"
+        ]
+      },
+      {
+        "shopify_utm_campaign": "BAR | Creative Test | Broad | US",
+        "shopify_utm_content": "Video | Your Pilates Grip Upgrade | Reformer | Dec 2026",
+        "meta_campaign_name": "BAR | Creative Test | Broad | US",
+        "meta_ad_name": "Video | Your Pilates Grip Upgrade | Reformer | Dec 2026",
+        "meta_spend": 264.95,
+        "shopify_orders": 2,
+        "shopify_revenue": 156.8,
+        "shopify_roas": 0.59,
+        "order_names": [
+          "#6675",
+          "#6688"
         ]
       },
       {
@@ -3636,27 +3639,27 @@
         "shopify_utm_content": "Video | Buy 2 Save 10% | SAVE2 | Dec 2026",
         "meta_campaign_name": "BAR | Two-Pair Offer Test | US | Nov 2026",
         "meta_ad_name": "Video | Buy 2 Save 10% | SAVE2 | Dec 2026",
-        "meta_spend": 140.11,
+        "meta_spend": 134.13,
         "shopify_orders": 1,
         "shopify_revenue": 83.95,
-        "shopify_roas": 0.6,
+        "shopify_roas": 0.63,
         "order_names": [
           "#6681"
         ]
       }
     ],
     "totals": {
-      "meta_spend": 985.55,
-      "shopify_orders": 9,
-      "shopify_revenue": 892.45,
-      "shopify_roas": 0.91
+      "meta_spend": 951.02,
+      "shopify_orders": 12,
+      "shopify_revenue": 1225.3,
+      "shopify_roas": 1.29
     }
   },
   "meta_ads_by_creative": {
     "window": {
-      "start": "2026-12-22",
-      "end": "2026-12-28",
-      "label": "Dec 22 \u2013 Dec 28, 2026",
+      "start": "2026-12-23",
+      "end": "2026-12-29",
+      "label": "Dec 23 \u2013 Dec 29, 2026",
       "days": 7
     },
     "rows": [
@@ -3666,22 +3669,23 @@
         "ad_sets": [
           "Prospecting"
         ],
-        "meta_spend": 352.06,
-        "meta_claims_purch": 5,
-        "meta_revenue": 493.75,
-        "meta_roas": 1.4,
-        "meta_cpa": 70.41,
-        "shopify_orders": 5,
-        "shopify_revenue": 493.75,
-        "shopify_roas": 1.4,
-        "shopify_cpa": 70.41,
+        "meta_spend": 352.53,
+        "meta_claims_purch": 7,
+        "meta_revenue": 816.65,
+        "meta_roas": 2.32,
+        "meta_cpa": 50.36,
+        "shopify_orders": 6,
+        "shopify_revenue": 732.7,
+        "shopify_roas": 2.08,
+        "shopify_cpa": 58.75,
         "active": true,
         "order_names": [
-          "#6647",
           "#6659",
           "#6674",
           "#6685",
-          "#6692"
+          "#6692",
+          "#6719",
+          "#6723"
         ],
         "meta_ad_names": [
           "IG Reel | Organic Winner 5.01x | Prospecting | Nov 18 2026"
@@ -3692,12 +3696,12 @@
             "level": "campaign (CBO)",
             "name": "Barreletix | Prospecting | CBO | US | May",
             "daily_budget": 50.0,
-            "avg_daily_spend_7d": 50.29,
+            "avg_daily_spend_7d": 50.36,
             "shared_with_creatives": 1
           }
         ],
         "daily_budget": 50.0,
-        "budget_avg_daily_spend_7d": 50.29
+        "budget_avg_daily_spend_7d": 50.36
       },
       {
         "ad": "Your Pilates Grip Upgrade",
@@ -3705,18 +3709,17 @@
         "ad_sets": [
           "Creative Test"
         ],
-        "meta_spend": 282.43,
-        "meta_claims_purch": 4,
-        "meta_revenue": 324.7,
-        "meta_roas": 1.15,
-        "meta_cpa": 70.61,
-        "shopify_orders": 3,
-        "shopify_revenue": 240.75,
-        "shopify_roas": 0.85,
-        "shopify_cpa": 94.14,
+        "meta_spend": 282.55,
+        "meta_claims_purch": 3,
+        "meta_revenue": 240.75,
+        "meta_roas": 0.85,
+        "meta_cpa": 94.18,
+        "shopify_orders": 2,
+        "shopify_revenue": 156.8,
+        "shopify_roas": 0.55,
+        "shopify_cpa": 141.28,
         "active": true,
         "order_names": [
-          "#6652",
           "#6675",
           "#6688"
         ],
@@ -3729,12 +3732,12 @@
             "level": "ad set",
             "name": "Broad | Men + Women 18-65+ | US",
             "daily_budget": 40.0,
-            "avg_daily_spend_7d": 40.35,
+            "avg_daily_spend_7d": 40.36,
             "shared_with_creatives": 1
           }
         ],
         "daily_budget": 40.0,
-        "budget_avg_daily_spend_7d": 40.35
+        "budget_avg_daily_spend_7d": 40.36
       },
       {
         "ad": "Upgrade Your Grip",
@@ -3742,19 +3745,19 @@
         "ad_sets": [
           "Other"
         ],
-        "meta_spend": 195.71,
+        "meta_spend": 197.68,
         "meta_claims_purch": 2,
-        "meta_revenue": 241.9,
-        "meta_roas": 1.24,
-        "meta_cpa": 97.86,
+        "meta_revenue": 167.9,
+        "meta_roas": 0.85,
+        "meta_cpa": 98.84,
         "shopify_orders": 2,
-        "shopify_revenue": 241.9,
-        "shopify_roas": 1.24,
-        "shopify_cpa": 97.86,
+        "shopify_revenue": 167.9,
+        "shopify_roas": 0.85,
+        "shopify_cpa": 98.84,
         "active": true,
         "order_names": [
-          "#6653",
-          "#6657"
+          "#6657",
+          "#6724"
         ],
         "meta_ad_names": [
           "RT | Upgrade Your Grip | Video | Nov 2026"
@@ -3765,12 +3768,12 @@
             "level": "campaign (CBO)",
             "name": "BAR | Retargeting | US | Nov 2026",
             "daily_budget": 35.0,
-            "avg_daily_spend_7d": 35.73,
+            "avg_daily_spend_7d": 35.05,
             "shared_with_creatives": 2
           }
         ],
         "daily_budget": 35.0,
-        "budget_avg_daily_spend_7d": 35.73
+        "budget_avg_daily_spend_7d": 35.05
       },
       {
         "ad": "Buy 2 Save 10%",
@@ -3778,15 +3781,15 @@
         "ad_sets": [
           "Other"
         ],
-        "meta_spend": 144.25,
-        "meta_claims_purch": 3,
-        "meta_revenue": 251.85,
-        "meta_roas": 1.75,
-        "meta_cpa": 48.08,
+        "meta_spend": 144.14,
+        "meta_claims_purch": 4,
+        "meta_revenue": 335.8,
+        "meta_roas": 2.33,
+        "meta_cpa": 36.03,
         "shopify_orders": 1,
         "shopify_revenue": 83.95,
         "shopify_roas": 0.58,
-        "shopify_cpa": 144.25,
+        "shopify_cpa": 144.14,
         "active": true,
         "order_names": [
           "#6681"
@@ -3800,12 +3803,12 @@
             "level": "campaign (CBO)",
             "name": "BAR | Two-Pair Offer Test | US | Nov 2026",
             "daily_budget": 20.0,
-            "avg_daily_spend_7d": 20.61,
+            "avg_daily_spend_7d": 20.59,
             "shared_with_creatives": 1
           }
         ],
         "daily_budget": 20.0,
-        "budget_avg_daily_spend_7d": 20.61
+        "budget_avg_daily_spend_7d": 20.59
       },
       {
         "ad": "Performance Skin",
@@ -3813,7 +3816,7 @@
         "ad_sets": [
           "Other"
         ],
-        "meta_spend": 54.43,
+        "meta_spend": 47.68,
         "meta_claims_purch": 0,
         "meta_revenue": 0.0,
         "meta_roas": 0.0,
@@ -3833,86 +3836,86 @@
             "level": "campaign (CBO)",
             "name": "BAR | Retargeting | US | Nov 2026",
             "daily_budget": 35.0,
-            "avg_daily_spend_7d": 35.73,
+            "avg_daily_spend_7d": 35.05,
             "shared_with_creatives": 2
           }
         ],
         "daily_budget": 35.0,
-        "budget_avg_daily_spend_7d": 35.73
+        "budget_avg_daily_spend_7d": 35.05
       }
     ],
     "totals": {
       "ad": "Total",
-      "meta_spend": 1028.88,
-      "meta_claims_purch": 14,
-      "meta_revenue": 1312.2,
-      "meta_roas": 1.28,
-      "meta_cpa": 73.49,
+      "meta_spend": 1024.58,
+      "meta_claims_purch": 16,
+      "meta_revenue": 1561.1,
+      "meta_roas": 1.52,
+      "meta_cpa": 64.04,
       "shopify_orders": 11,
-      "shopify_revenue": 1060.35,
-      "shopify_roas": 1.03,
-      "shopify_cpa": 93.53
+      "shopify_revenue": 1141.35,
+      "shopify_roas": 1.11,
+      "shopify_cpa": 93.14
     },
     "campaigns": [
       {
         "campaign": "Barreletix | Prospecting | CBO | US | May",
-        "meta_spend": 352.06,
-        "meta_claims_purch": 5,
-        "meta_revenue": 493.75,
-        "meta_roas": 1.4,
-        "shopify_orders": 5,
-        "shopify_revenue": 493.75,
-        "shopify_roas": 1.4,
-        "shopify_cpa": 70.41,
+        "meta_spend": 352.53,
+        "meta_claims_purch": 7,
+        "meta_revenue": 816.65,
+        "meta_roas": 2.32,
+        "shopify_orders": 6,
+        "shopify_revenue": 732.7,
+        "shopify_roas": 2.08,
+        "shopify_cpa": 58.75,
         "order_names": [
-          "#6647",
           "#6659",
           "#6674",
           "#6685",
-          "#6692"
+          "#6692",
+          "#6719",
+          "#6723"
         ]
       },
       {
         "campaign": "BAR | Creative Test | Broad | US",
-        "meta_spend": 282.43,
-        "meta_claims_purch": 4,
-        "meta_revenue": 324.7,
-        "meta_roas": 1.15,
-        "shopify_orders": 3,
-        "shopify_revenue": 240.75,
-        "shopify_roas": 0.85,
-        "shopify_cpa": 94.14,
+        "meta_spend": 282.55,
+        "meta_claims_purch": 3,
+        "meta_revenue": 240.75,
+        "meta_roas": 0.85,
+        "shopify_orders": 2,
+        "shopify_revenue": 156.8,
+        "shopify_roas": 0.55,
+        "shopify_cpa": 141.28,
         "order_names": [
-          "#6652",
           "#6675",
           "#6688"
         ]
       },
       {
         "campaign": "BAR | Retargeting | US | Nov 2026",
-        "meta_spend": 250.14,
+        "meta_spend": 245.36,
         "meta_claims_purch": 2,
-        "meta_revenue": 241.9,
-        "meta_roas": 0.97,
+        "meta_revenue": 167.9,
+        "meta_roas": 0.68,
         "shopify_orders": 2,
-        "shopify_revenue": 241.9,
-        "shopify_roas": 0.97,
-        "shopify_cpa": 125.07,
+        "shopify_revenue": 167.9,
+        "shopify_roas": 0.68,
+        "shopify_cpa": 122.68,
         "order_names": [
-          "#6653",
-          "#6657"
+          "#6657",
+          "#6724"
         ]
       },
       {
         "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
-        "meta_spend": 144.25,
-        "meta_claims_purch": 3,
-        "meta_revenue": 251.85,
-        "meta_roas": 1.75,
+        "meta_spend": 144.14,
+        "meta_claims_purch": 4,
+        "meta_revenue": 335.8,
+        "meta_roas": 2.33,
         "shopify_orders": 1,
         "shopify_revenue": 83.95,
         "shopify_roas": 0.58,
-        "shopify_cpa": 144.25,
+        "shopify_cpa": 144.14,
         "order_names": [
           "#6681"
         ]
@@ -3921,7 +3924,7 @@
     "source_note": "Live Meta ad insights + Shopify last-touch utm_content (last 7 complete days)"
   },
   "channel_mix": {
-    "generated_at": "2026-12-29T21:01:40.701669-05:00",
+    "generated_at": "2026-12-30T14:47:49.721089-05:00",
     "shopify_attribution": "landing_site UTM \u00b7 Meta paid requires utm_campaign",
     "monthly_from": "2026-06-01",
     "monthly": [
@@ -4005,26 +4008,26 @@
       },
       {
         "month": "2026-12",
-        "meta_revenue": 4790.89,
-        "google_revenue": 11840.93,
-        "pinterest_revenue": 241.9,
-        "meta_orders": 46,
-        "google_orders": 121,
-        "pinterest_orders": 2,
-        "total_ad_revenue": 16873.72,
-        "meta_share_pct": 28,
-        "google_share_pct": 70,
-        "pinterest_share_pct": 1
+        "meta_revenue": 5291.64,
+        "google_revenue": 12144.58,
+        "pinterest_revenue": 325.85,
+        "meta_orders": 51,
+        "google_orders": 124,
+        "pinterest_orders": 3,
+        "total_ad_revenue": 17762.07,
+        "meta_share_pct": 30,
+        "google_share_pct": 68,
+        "pinterest_share_pct": 2
       }
     ],
     "last_30d": {
-      "meta_revenue": 4069.0,
-      "google_revenue": 8927.0,
-      "pinterest_revenue": 0.0,
-      "total_ad_revenue": 12996.0,
-      "meta_share_pct": 31,
-      "google_share_pct": 69,
-      "pinterest_share_pct": 0
+      "meta_revenue": 4401.0,
+      "google_revenue": 8826.0,
+      "pinterest_revenue": 84.0,
+      "total_ad_revenue": 13311.0,
+      "meta_share_pct": 33,
+      "google_share_pct": 66,
+      "pinterest_share_pct": 1
     },
     "pinterest": {
       "platform_analysis_note": "Jul 14, 2026 report \u00b7 Pinterest Ads Manager / historical export (not Shopify)",
@@ -4090,8 +4093,8 @@
         },
         {
           "month": "2026-12",
-          "orders": 2,
-          "revenue": 241.9
+          "orders": 3,
+          "revenue": 325.85
         }
       ],
       "current_plan": {
@@ -4135,10 +4138,258 @@
     },
     "errors": {},
     "meta": {
-      "generated_for": "2026-12-29",
-      "as_of": "2026-12-29T21:00:45.890369-05:00",
+      "generated_for": "2026-12-30",
+      "as_of": "2026-12-30T14:47:43.112188-05:00",
       "attribution": "Meta = platform-claimed purchases/value (account default attribution). Shopify = last-visit utm_content (store truth).",
       "today": {
+        "window": {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "label": "Wed Dec 30, 2026",
+          "days": 1
+        },
+        "rows": [
+          {
+            "ad": "Organic Winner 5.01x",
+            "ad_set": "Prospecting",
+            "ad_sets": [
+              "Prospecting"
+            ],
+            "meta_spend": 22.58,
+            "meta_claims_purch": 2,
+            "meta_revenue": 167.9,
+            "meta_roas": 7.44,
+            "meta_cpa": 11.29,
+            "shopify_orders": 2,
+            "shopify_revenue": 167.9,
+            "shopify_roas": 7.44,
+            "shopify_cpa": 11.29,
+            "active": true,
+            "order_names": [
+              "#6725",
+              "#6730"
+            ],
+            "meta_ad_names": [
+              "IG Reel | Organic Winner 5.01x | Prospecting | Nov 18 2026"
+            ],
+            "active_now": true,
+            "budgets": [
+              {
+                "level": "campaign (CBO)",
+                "name": "Barreletix | Prospecting | CBO | US | May",
+                "daily_budget": 50.0,
+                "avg_daily_spend_7d": 50.36,
+                "shared_with_creatives": 1
+              }
+            ],
+            "daily_budget": 50.0,
+            "budget_avg_daily_spend_7d": 50.36
+          },
+          {
+            "ad": "Your Pilates Grip Upgrade",
+            "ad_set": "Creative Test",
+            "ad_sets": [
+              "Creative Test"
+            ],
+            "meta_spend": 20.62,
+            "meta_claims_purch": 0,
+            "meta_revenue": 0.0,
+            "meta_roas": 0.0,
+            "meta_cpa": null,
+            "shopify_orders": 0,
+            "shopify_revenue": 0.0,
+            "shopify_roas": 0.0,
+            "shopify_cpa": null,
+            "active": true,
+            "order_names": [],
+            "meta_ad_names": [
+              "Video | Your Pilates Grip Upgrade | Reformer | Dec 2026"
+            ],
+            "active_now": true,
+            "budgets": [
+              {
+                "level": "ad set",
+                "name": "Broad | Men + Women 18-65+ | US",
+                "daily_budget": 40.0,
+                "avg_daily_spend_7d": 40.36,
+                "shared_with_creatives": 1
+              }
+            ],
+            "daily_budget": 40.0,
+            "budget_avg_daily_spend_7d": 40.36
+          },
+          {
+            "ad": "Upgrade Your Grip",
+            "ad_set": "Other",
+            "ad_sets": [
+              "Other"
+            ],
+            "meta_spend": 16.76,
+            "meta_claims_purch": 1,
+            "meta_revenue": 83.95,
+            "meta_roas": 5.01,
+            "meta_cpa": 16.76,
+            "shopify_orders": 1,
+            "shopify_revenue": 83.95,
+            "shopify_roas": 5.01,
+            "shopify_cpa": 16.76,
+            "active": true,
+            "order_names": [
+              "#6728"
+            ],
+            "meta_ad_names": [
+              "RT | Upgrade Your Grip | Video | Nov 2026"
+            ],
+            "active_now": true,
+            "budgets": [
+              {
+                "level": "campaign (CBO)",
+                "name": "BAR | Retargeting | US | Nov 2026",
+                "daily_budget": 35.0,
+                "avg_daily_spend_7d": 35.05,
+                "shared_with_creatives": 2
+              }
+            ],
+            "daily_budget": 35.0,
+            "budget_avg_daily_spend_7d": 35.05
+          },
+          {
+            "ad": "Buy 2 Save 10%",
+            "ad_set": "Other",
+            "ad_sets": [
+              "Other"
+            ],
+            "meta_spend": 9.97,
+            "meta_claims_purch": 0,
+            "meta_revenue": 0.0,
+            "meta_roas": 0.0,
+            "meta_cpa": null,
+            "shopify_orders": 0,
+            "shopify_revenue": 0.0,
+            "shopify_roas": 0.0,
+            "shopify_cpa": null,
+            "active": true,
+            "order_names": [],
+            "meta_ad_names": [
+              "Video | Buy 2 Save 10% | SAVE2 | Dec 2026"
+            ],
+            "active_now": true,
+            "budgets": [
+              {
+                "level": "campaign (CBO)",
+                "name": "BAR | Two-Pair Offer Test | US | Nov 2026",
+                "daily_budget": 20.0,
+                "avg_daily_spend_7d": 20.59,
+                "shared_with_creatives": 1
+              }
+            ],
+            "daily_budget": 20.0,
+            "budget_avg_daily_spend_7d": 20.59
+          },
+          {
+            "ad": "Performance Skin",
+            "ad_set": "Other",
+            "ad_sets": [
+              "Other"
+            ],
+            "meta_spend": 2.59,
+            "meta_claims_purch": 0,
+            "meta_revenue": 0.0,
+            "meta_roas": 0.0,
+            "meta_cpa": null,
+            "shopify_orders": 0,
+            "shopify_revenue": 0.0,
+            "shopify_roas": 0.0,
+            "shopify_cpa": null,
+            "active": true,
+            "order_names": [],
+            "meta_ad_names": [
+              "RT | Performance Skin | IG Reel | Dec 2026"
+            ],
+            "active_now": true,
+            "budgets": [
+              {
+                "level": "campaign (CBO)",
+                "name": "BAR | Retargeting | US | Nov 2026",
+                "daily_budget": 35.0,
+                "avg_daily_spend_7d": 35.05,
+                "shared_with_creatives": 2
+              }
+            ],
+            "daily_budget": 35.0,
+            "budget_avg_daily_spend_7d": 35.05
+          }
+        ],
+        "totals": {
+          "ad": "Total",
+          "meta_spend": 72.52,
+          "meta_claims_purch": 3,
+          "meta_revenue": 251.85,
+          "meta_roas": 3.47,
+          "meta_cpa": 24.17,
+          "shopify_orders": 3,
+          "shopify_revenue": 251.85,
+          "shopify_roas": 3.47,
+          "shopify_cpa": 24.17
+        },
+        "campaigns": [
+          {
+            "campaign": "Barreletix | Prospecting | CBO | US | May",
+            "meta_spend": 22.58,
+            "meta_claims_purch": 2,
+            "meta_revenue": 167.9,
+            "meta_roas": 7.44,
+            "shopify_orders": 2,
+            "shopify_revenue": 167.9,
+            "shopify_roas": 7.44,
+            "shopify_cpa": 11.29,
+            "order_names": [
+              "#6725",
+              "#6730"
+            ]
+          },
+          {
+            "campaign": "BAR | Creative Test | Broad | US",
+            "meta_spend": 20.62,
+            "meta_claims_purch": 0,
+            "meta_revenue": 0.0,
+            "meta_roas": 0.0,
+            "shopify_orders": 0,
+            "shopify_revenue": 0.0,
+            "shopify_roas": 0.0,
+            "shopify_cpa": null,
+            "order_names": []
+          },
+          {
+            "campaign": "BAR | Retargeting | US | Nov 2026",
+            "meta_spend": 19.35,
+            "meta_claims_purch": 1,
+            "meta_revenue": 83.95,
+            "meta_roas": 4.34,
+            "shopify_orders": 1,
+            "shopify_revenue": 83.95,
+            "shopify_roas": 4.34,
+            "shopify_cpa": 19.35,
+            "order_names": [
+              "#6728"
+            ]
+          },
+          {
+            "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
+            "meta_spend": 9.97,
+            "meta_claims_purch": 0,
+            "meta_revenue": 0.0,
+            "meta_roas": 0.0,
+            "shopify_orders": 0,
+            "shopify_revenue": 0.0,
+            "shopify_roas": 0.0,
+            "shopify_cpa": null,
+            "order_names": []
+          }
+        ],
+        "partial": true
+      },
+      "yesterday": {
         "window": {
           "start": "2026-12-29",
           "end": "2026-12-29",
@@ -4152,18 +4403,19 @@
             "ad_sets": [
               "Prospecting"
             ],
-            "meta_spend": 43.84,
-            "meta_claims_purch": 2,
-            "meta_revenue": 241.9,
-            "meta_roas": 5.52,
-            "meta_cpa": 21.92,
-            "shopify_orders": 1,
-            "shopify_revenue": 157.95,
-            "shopify_roas": 3.6,
-            "shopify_cpa": 43.84,
+            "meta_spend": 56.59,
+            "meta_claims_purch": 3,
+            "meta_revenue": 406.85,
+            "meta_roas": 7.19,
+            "meta_cpa": 18.86,
+            "shopify_orders": 2,
+            "shopify_revenue": 322.9,
+            "shopify_roas": 5.71,
+            "shopify_cpa": 28.3,
             "active": true,
             "order_names": [
-              "#6719"
+              "#6719",
+              "#6723"
             ],
             "meta_ad_names": [
               "IG Reel | Organic Winner 5.01x | Prospecting | Nov 18 2026"
@@ -4174,12 +4426,12 @@
                 "level": "campaign (CBO)",
                 "name": "Barreletix | Prospecting | CBO | US | May",
                 "daily_budget": 50.0,
-                "avg_daily_spend_7d": 50.29,
+                "avg_daily_spend_7d": 50.36,
                 "shared_with_creatives": 1
               }
             ],
             "daily_budget": 50.0,
-            "budget_avg_daily_spend_7d": 50.29
+            "budget_avg_daily_spend_7d": 50.36
           },
           {
             "ad": "Your Pilates Grip Upgrade",
@@ -4187,7 +4439,7 @@
             "ad_sets": [
               "Creative Test"
             ],
-            "meta_spend": 33.57,
+            "meta_spend": 44.16,
             "meta_claims_purch": 0,
             "meta_revenue": 0.0,
             "meta_roas": 0.0,
@@ -4207,12 +4459,12 @@
                 "level": "ad set",
                 "name": "Broad | Men + Women 18-65+ | US",
                 "daily_budget": 40.0,
-                "avg_daily_spend_7d": 40.35,
+                "avg_daily_spend_7d": 40.36,
                 "shared_with_creatives": 1
               }
             ],
             "daily_budget": 40.0,
-            "budget_avg_daily_spend_7d": 40.35
+            "budget_avg_daily_spend_7d": 40.36
           },
           {
             "ad": "Upgrade Your Grip",
@@ -4220,17 +4472,19 @@
             "ad_sets": [
               "Other"
             ],
-            "meta_spend": 24.36,
-            "meta_claims_purch": 0,
-            "meta_revenue": 0.0,
-            "meta_roas": 0.0,
-            "meta_cpa": null,
-            "shopify_orders": 0,
-            "shopify_revenue": 0.0,
-            "shopify_roas": 0.0,
-            "shopify_cpa": null,
+            "meta_spend": 34.33,
+            "meta_claims_purch": 1,
+            "meta_revenue": 83.95,
+            "meta_roas": 2.45,
+            "meta_cpa": 34.33,
+            "shopify_orders": 1,
+            "shopify_revenue": 83.95,
+            "shopify_roas": 2.45,
+            "shopify_cpa": 34.33,
             "active": true,
-            "order_names": [],
+            "order_names": [
+              "#6724"
+            ],
             "meta_ad_names": [
               "RT | Upgrade Your Grip | Video | Nov 2026"
             ],
@@ -4240,12 +4494,12 @@
                 "level": "campaign (CBO)",
                 "name": "BAR | Retargeting | US | Nov 2026",
                 "daily_budget": 35.0,
-                "avg_daily_spend_7d": 35.73,
+                "avg_daily_spend_7d": 35.05,
                 "shared_with_creatives": 2
               }
             ],
             "daily_budget": 35.0,
-            "budget_avg_daily_spend_7d": 35.73
+            "budget_avg_daily_spend_7d": 35.05
           },
           {
             "ad": "Buy 2 Save 10%",
@@ -4253,11 +4507,11 @@
             "ad_sets": [
               "Other"
             ],
-            "meta_spend": 16.4,
+            "meta_spend": 20.43,
             "meta_claims_purch": 1,
             "meta_revenue": 83.95,
-            "meta_roas": 5.12,
-            "meta_cpa": 16.4,
+            "meta_roas": 4.11,
+            "meta_cpa": 20.43,
             "shopify_orders": 0,
             "shopify_revenue": 0.0,
             "shopify_roas": 0.0,
@@ -4273,12 +4527,12 @@
                 "level": "campaign (CBO)",
                 "name": "BAR | Two-Pair Offer Test | US | Nov 2026",
                 "daily_budget": 20.0,
-                "avg_daily_spend_7d": 20.61,
+                "avg_daily_spend_7d": 20.59,
                 "shared_with_creatives": 1
               }
             ],
             "daily_budget": 20.0,
-            "budget_avg_daily_spend_7d": 20.61
+            "budget_avg_daily_spend_7d": 20.59
           },
           {
             "ad": "Performance Skin",
@@ -4286,7 +4540,7 @@
             "ad_sets": [
               "Other"
             ],
-            "meta_spend": 3.49,
+            "meta_spend": 5.18,
             "meta_claims_purch": 0,
             "meta_revenue": 0.0,
             "meta_roas": 0.0,
@@ -4306,44 +4560,45 @@
                 "level": "campaign (CBO)",
                 "name": "BAR | Retargeting | US | Nov 2026",
                 "daily_budget": 35.0,
-                "avg_daily_spend_7d": 35.73,
+                "avg_daily_spend_7d": 35.05,
                 "shared_with_creatives": 2
               }
             ],
             "daily_budget": 35.0,
-            "budget_avg_daily_spend_7d": 35.73
+            "budget_avg_daily_spend_7d": 35.05
           }
         ],
         "totals": {
           "ad": "Total",
-          "meta_spend": 121.66,
-          "meta_claims_purch": 3,
-          "meta_revenue": 325.85,
-          "meta_roas": 2.68,
-          "meta_cpa": 40.55,
-          "shopify_orders": 1,
-          "shopify_revenue": 157.95,
-          "shopify_roas": 1.3,
-          "shopify_cpa": 121.66
+          "meta_spend": 160.69,
+          "meta_claims_purch": 5,
+          "meta_revenue": 574.75,
+          "meta_roas": 3.58,
+          "meta_cpa": 32.14,
+          "shopify_orders": 3,
+          "shopify_revenue": 406.85,
+          "shopify_roas": 2.53,
+          "shopify_cpa": 53.56
         },
         "campaigns": [
           {
             "campaign": "Barreletix | Prospecting | CBO | US | May",
-            "meta_spend": 43.84,
-            "meta_claims_purch": 2,
-            "meta_revenue": 241.9,
-            "meta_roas": 5.52,
-            "shopify_orders": 1,
-            "shopify_revenue": 157.95,
-            "shopify_roas": 3.6,
-            "shopify_cpa": 43.84,
+            "meta_spend": 56.59,
+            "meta_claims_purch": 3,
+            "meta_revenue": 406.85,
+            "meta_roas": 7.19,
+            "shopify_orders": 2,
+            "shopify_revenue": 322.9,
+            "shopify_roas": 5.71,
+            "shopify_cpa": 28.3,
             "order_names": [
-              "#6719"
+              "#6719",
+              "#6723"
             ]
           },
           {
             "campaign": "BAR | Creative Test | Broad | US",
-            "meta_spend": 33.57,
+            "meta_spend": 44.16,
             "meta_claims_purch": 0,
             "meta_revenue": 0.0,
             "meta_roas": 0.0,
@@ -4355,264 +4610,24 @@
           },
           {
             "campaign": "BAR | Retargeting | US | Nov 2026",
-            "meta_spend": 27.85,
-            "meta_claims_purch": 0,
-            "meta_revenue": 0.0,
-            "meta_roas": 0.0,
-            "shopify_orders": 0,
-            "shopify_revenue": 0.0,
-            "shopify_roas": 0.0,
-            "shopify_cpa": null,
-            "order_names": []
-          },
-          {
-            "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
-            "meta_spend": 16.4,
+            "meta_spend": 39.51,
             "meta_claims_purch": 1,
             "meta_revenue": 83.95,
-            "meta_roas": 5.12,
-            "shopify_orders": 0,
-            "shopify_revenue": 0.0,
-            "shopify_roas": 0.0,
-            "shopify_cpa": null,
-            "order_names": []
-          }
-        ],
-        "partial": true
-      },
-      "yesterday": {
-        "window": {
-          "start": "2026-12-28",
-          "end": "2026-12-28",
-          "label": "Mon Dec 28, 2026",
-          "days": 1
-        },
-        "rows": [
-          {
-            "ad": "Organic Winner 5.01x",
-            "ad_set": "Prospecting",
-            "ad_sets": [
-              "Prospecting"
-            ],
-            "meta_spend": 47.4,
-            "meta_claims_purch": 1,
-            "meta_revenue": 83.95,
-            "meta_roas": 1.77,
-            "meta_cpa": 47.4,
+            "meta_roas": 2.12,
             "shopify_orders": 1,
             "shopify_revenue": 83.95,
-            "shopify_roas": 1.77,
-            "shopify_cpa": 47.4,
-            "active": true,
+            "shopify_roas": 2.12,
+            "shopify_cpa": 39.51,
             "order_names": [
-              "#6692"
-            ],
-            "meta_ad_names": [
-              "IG Reel | Organic Winner 5.01x | Prospecting | Nov 18 2026"
-            ],
-            "active_now": true,
-            "budgets": [
-              {
-                "level": "campaign (CBO)",
-                "name": "Barreletix | Prospecting | CBO | US | May",
-                "daily_budget": 50.0,
-                "avg_daily_spend_7d": 50.29,
-                "shared_with_creatives": 1
-              }
-            ],
-            "daily_budget": 50.0,
-            "budget_avg_daily_spend_7d": 50.29
-          },
-          {
-            "ad": "Your Pilates Grip Upgrade",
-            "ad_set": "Creative Test",
-            "ad_sets": [
-              "Creative Test"
-            ],
-            "meta_spend": 38.34,
-            "meta_claims_purch": 0,
-            "meta_revenue": 0.0,
-            "meta_roas": 0.0,
-            "meta_cpa": null,
-            "shopify_orders": 0,
-            "shopify_revenue": 0.0,
-            "shopify_roas": 0.0,
-            "shopify_cpa": null,
-            "active": true,
-            "order_names": [],
-            "meta_ad_names": [
-              "Video | Your Pilates Grip Upgrade | Reformer | Dec 2026"
-            ],
-            "active_now": true,
-            "budgets": [
-              {
-                "level": "ad set",
-                "name": "Broad | Men + Women 18-65+ | US",
-                "daily_budget": 40.0,
-                "avg_daily_spend_7d": 40.35,
-                "shared_with_creatives": 1
-              }
-            ],
-            "daily_budget": 40.0,
-            "budget_avg_daily_spend_7d": 40.35
-          },
-          {
-            "ad": "Upgrade Your Grip",
-            "ad_set": "Other",
-            "ad_sets": [
-              "Other"
-            ],
-            "meta_spend": 28.91,
-            "meta_claims_purch": 0,
-            "meta_revenue": 0.0,
-            "meta_roas": 0.0,
-            "meta_cpa": null,
-            "shopify_orders": 0,
-            "shopify_revenue": 0.0,
-            "shopify_roas": 0.0,
-            "shopify_cpa": null,
-            "active": true,
-            "order_names": [],
-            "meta_ad_names": [
-              "RT | Upgrade Your Grip | Video | Nov 2026"
-            ],
-            "active_now": true,
-            "budgets": [
-              {
-                "level": "campaign (CBO)",
-                "name": "BAR | Retargeting | US | Nov 2026",
-                "daily_budget": 35.0,
-                "avg_daily_spend_7d": 35.73,
-                "shared_with_creatives": 2
-              }
-            ],
-            "daily_budget": 35.0,
-            "budget_avg_daily_spend_7d": 35.73
-          },
-          {
-            "ad": "Buy 2 Save 10%",
-            "ad_set": "Other",
-            "ad_sets": [
-              "Other"
-            ],
-            "meta_spend": 20.58,
-            "meta_claims_purch": 0,
-            "meta_revenue": 0.0,
-            "meta_roas": 0.0,
-            "meta_cpa": null,
-            "shopify_orders": 0,
-            "shopify_revenue": 0.0,
-            "shopify_roas": 0.0,
-            "shopify_cpa": null,
-            "active": true,
-            "order_names": [],
-            "meta_ad_names": [
-              "Video | Buy 2 Save 10% | SAVE2 | Dec 2026"
-            ],
-            "active_now": true,
-            "budgets": [
-              {
-                "level": "campaign (CBO)",
-                "name": "BAR | Two-Pair Offer Test | US | Nov 2026",
-                "daily_budget": 20.0,
-                "avg_daily_spend_7d": 20.61,
-                "shared_with_creatives": 1
-              }
-            ],
-            "daily_budget": 20.0,
-            "budget_avg_daily_spend_7d": 20.61
-          },
-          {
-            "ad": "Performance Skin",
-            "ad_set": "Other",
-            "ad_sets": [
-              "Other"
-            ],
-            "meta_spend": 6.85,
-            "meta_claims_purch": 0,
-            "meta_revenue": 0.0,
-            "meta_roas": 0.0,
-            "meta_cpa": null,
-            "shopify_orders": 0,
-            "shopify_revenue": 0.0,
-            "shopify_roas": 0.0,
-            "shopify_cpa": null,
-            "active": true,
-            "order_names": [],
-            "meta_ad_names": [
-              "RT | Performance Skin | IG Reel | Dec 2026"
-            ],
-            "active_now": true,
-            "budgets": [
-              {
-                "level": "campaign (CBO)",
-                "name": "BAR | Retargeting | US | Nov 2026",
-                "daily_budget": 35.0,
-                "avg_daily_spend_7d": 35.73,
-                "shared_with_creatives": 2
-              }
-            ],
-            "daily_budget": 35.0,
-            "budget_avg_daily_spend_7d": 35.73
-          }
-        ],
-        "totals": {
-          "ad": "Total",
-          "meta_spend": 142.08,
-          "meta_claims_purch": 1,
-          "meta_revenue": 83.95,
-          "meta_roas": 0.59,
-          "meta_cpa": 142.08,
-          "shopify_orders": 1,
-          "shopify_revenue": 83.95,
-          "shopify_roas": 0.59,
-          "shopify_cpa": 142.08
-        },
-        "campaigns": [
-          {
-            "campaign": "Barreletix | Prospecting | CBO | US | May",
-            "meta_spend": 47.4,
-            "meta_claims_purch": 1,
-            "meta_revenue": 83.95,
-            "meta_roas": 1.77,
-            "shopify_orders": 1,
-            "shopify_revenue": 83.95,
-            "shopify_roas": 1.77,
-            "shopify_cpa": 47.4,
-            "order_names": [
-              "#6692"
+              "#6724"
             ]
           },
           {
-            "campaign": "BAR | Creative Test | Broad | US",
-            "meta_spend": 38.34,
-            "meta_claims_purch": 0,
-            "meta_revenue": 0.0,
-            "meta_roas": 0.0,
-            "shopify_orders": 0,
-            "shopify_revenue": 0.0,
-            "shopify_roas": 0.0,
-            "shopify_cpa": null,
-            "order_names": []
-          },
-          {
-            "campaign": "BAR | Retargeting | US | Nov 2026",
-            "meta_spend": 35.76,
-            "meta_claims_purch": 0,
-            "meta_revenue": 0.0,
-            "meta_roas": 0.0,
-            "shopify_orders": 0,
-            "shopify_revenue": 0.0,
-            "shopify_roas": 0.0,
-            "shopify_cpa": null,
-            "order_names": []
-          },
-          {
             "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
-            "meta_spend": 20.58,
-            "meta_claims_purch": 0,
-            "meta_revenue": 0.0,
-            "meta_roas": 0.0,
+            "meta_spend": 20.43,
+            "meta_claims_purch": 1,
+            "meta_revenue": 83.95,
+            "meta_roas": 4.11,
             "shopify_orders": 0,
             "shopify_revenue": 0.0,
             "shopify_roas": 0.0,
@@ -4623,9 +4638,9 @@
       },
       "7d": {
         "window": {
-          "start": "2026-12-22",
-          "end": "2026-12-28",
-          "label": "Dec 22 \u2013 Dec 28, 2026",
+          "start": "2026-12-23",
+          "end": "2026-12-29",
+          "label": "Dec 23 \u2013 Dec 29, 2026",
           "days": 7
         },
         "rows": [
@@ -4635,22 +4650,23 @@
             "ad_sets": [
               "Prospecting"
             ],
-            "meta_spend": 352.06,
-            "meta_claims_purch": 5,
-            "meta_revenue": 493.75,
-            "meta_roas": 1.4,
-            "meta_cpa": 70.41,
-            "shopify_orders": 5,
-            "shopify_revenue": 493.75,
-            "shopify_roas": 1.4,
-            "shopify_cpa": 70.41,
+            "meta_spend": 352.53,
+            "meta_claims_purch": 7,
+            "meta_revenue": 816.65,
+            "meta_roas": 2.32,
+            "meta_cpa": 50.36,
+            "shopify_orders": 6,
+            "shopify_revenue": 732.7,
+            "shopify_roas": 2.08,
+            "shopify_cpa": 58.75,
             "active": true,
             "order_names": [
-              "#6647",
               "#6659",
               "#6674",
               "#6685",
-              "#6692"
+              "#6692",
+              "#6719",
+              "#6723"
             ],
             "meta_ad_names": [
               "IG Reel | Organic Winner 5.01x | Prospecting | Nov 18 2026"
@@ -4661,12 +4677,12 @@
                 "level": "campaign (CBO)",
                 "name": "Barreletix | Prospecting | CBO | US | May",
                 "daily_budget": 50.0,
-                "avg_daily_spend_7d": 50.29,
+                "avg_daily_spend_7d": 50.36,
                 "shared_with_creatives": 1
               }
             ],
             "daily_budget": 50.0,
-            "budget_avg_daily_spend_7d": 50.29
+            "budget_avg_daily_spend_7d": 50.36
           },
           {
             "ad": "Your Pilates Grip Upgrade",
@@ -4674,18 +4690,17 @@
             "ad_sets": [
               "Creative Test"
             ],
-            "meta_spend": 282.43,
-            "meta_claims_purch": 4,
-            "meta_revenue": 324.7,
-            "meta_roas": 1.15,
-            "meta_cpa": 70.61,
-            "shopify_orders": 3,
-            "shopify_revenue": 240.75,
-            "shopify_roas": 0.85,
-            "shopify_cpa": 94.14,
+            "meta_spend": 282.55,
+            "meta_claims_purch": 3,
+            "meta_revenue": 240.75,
+            "meta_roas": 0.85,
+            "meta_cpa": 94.18,
+            "shopify_orders": 2,
+            "shopify_revenue": 156.8,
+            "shopify_roas": 0.55,
+            "shopify_cpa": 141.28,
             "active": true,
             "order_names": [
-              "#6652",
               "#6675",
               "#6688"
             ],
@@ -4698,12 +4713,12 @@
                 "level": "ad set",
                 "name": "Broad | Men + Women 18-65+ | US",
                 "daily_budget": 40.0,
-                "avg_daily_spend_7d": 40.35,
+                "avg_daily_spend_7d": 40.36,
                 "shared_with_creatives": 1
               }
             ],
             "daily_budget": 40.0,
-            "budget_avg_daily_spend_7d": 40.35
+            "budget_avg_daily_spend_7d": 40.36
           },
           {
             "ad": "Upgrade Your Grip",
@@ -4711,19 +4726,19 @@
             "ad_sets": [
               "Other"
             ],
-            "meta_spend": 195.71,
+            "meta_spend": 197.68,
             "meta_claims_purch": 2,
-            "meta_revenue": 241.9,
-            "meta_roas": 1.24,
-            "meta_cpa": 97.86,
+            "meta_revenue": 167.9,
+            "meta_roas": 0.85,
+            "meta_cpa": 98.84,
             "shopify_orders": 2,
-            "shopify_revenue": 241.9,
-            "shopify_roas": 1.24,
-            "shopify_cpa": 97.86,
+            "shopify_revenue": 167.9,
+            "shopify_roas": 0.85,
+            "shopify_cpa": 98.84,
             "active": true,
             "order_names": [
-              "#6653",
-              "#6657"
+              "#6657",
+              "#6724"
             ],
             "meta_ad_names": [
               "RT | Upgrade Your Grip | Video | Nov 2026"
@@ -4734,12 +4749,12 @@
                 "level": "campaign (CBO)",
                 "name": "BAR | Retargeting | US | Nov 2026",
                 "daily_budget": 35.0,
-                "avg_daily_spend_7d": 35.73,
+                "avg_daily_spend_7d": 35.05,
                 "shared_with_creatives": 2
               }
             ],
             "daily_budget": 35.0,
-            "budget_avg_daily_spend_7d": 35.73
+            "budget_avg_daily_spend_7d": 35.05
           },
           {
             "ad": "Buy 2 Save 10%",
@@ -4747,15 +4762,15 @@
             "ad_sets": [
               "Other"
             ],
-            "meta_spend": 144.25,
-            "meta_claims_purch": 3,
-            "meta_revenue": 251.85,
-            "meta_roas": 1.75,
-            "meta_cpa": 48.08,
+            "meta_spend": 144.14,
+            "meta_claims_purch": 4,
+            "meta_revenue": 335.8,
+            "meta_roas": 2.33,
+            "meta_cpa": 36.03,
             "shopify_orders": 1,
             "shopify_revenue": 83.95,
             "shopify_roas": 0.58,
-            "shopify_cpa": 144.25,
+            "shopify_cpa": 144.14,
             "active": true,
             "order_names": [
               "#6681"
@@ -4769,12 +4784,12 @@
                 "level": "campaign (CBO)",
                 "name": "BAR | Two-Pair Offer Test | US | Nov 2026",
                 "daily_budget": 20.0,
-                "avg_daily_spend_7d": 20.61,
+                "avg_daily_spend_7d": 20.59,
                 "shared_with_creatives": 1
               }
             ],
             "daily_budget": 20.0,
-            "budget_avg_daily_spend_7d": 20.61
+            "budget_avg_daily_spend_7d": 20.59
           },
           {
             "ad": "Performance Skin",
@@ -4782,7 +4797,7 @@
             "ad_sets": [
               "Other"
             ],
-            "meta_spend": 54.43,
+            "meta_spend": 47.68,
             "meta_claims_purch": 0,
             "meta_revenue": 0.0,
             "meta_roas": 0.0,
@@ -4802,86 +4817,86 @@
                 "level": "campaign (CBO)",
                 "name": "BAR | Retargeting | US | Nov 2026",
                 "daily_budget": 35.0,
-                "avg_daily_spend_7d": 35.73,
+                "avg_daily_spend_7d": 35.05,
                 "shared_with_creatives": 2
               }
             ],
             "daily_budget": 35.0,
-            "budget_avg_daily_spend_7d": 35.73
+            "budget_avg_daily_spend_7d": 35.05
           }
         ],
         "totals": {
           "ad": "Total",
-          "meta_spend": 1028.88,
-          "meta_claims_purch": 14,
-          "meta_revenue": 1312.2,
-          "meta_roas": 1.28,
-          "meta_cpa": 73.49,
+          "meta_spend": 1024.58,
+          "meta_claims_purch": 16,
+          "meta_revenue": 1561.1,
+          "meta_roas": 1.52,
+          "meta_cpa": 64.04,
           "shopify_orders": 11,
-          "shopify_revenue": 1060.35,
-          "shopify_roas": 1.03,
-          "shopify_cpa": 93.53
+          "shopify_revenue": 1141.35,
+          "shopify_roas": 1.11,
+          "shopify_cpa": 93.14
         },
         "campaigns": [
           {
             "campaign": "Barreletix | Prospecting | CBO | US | May",
-            "meta_spend": 352.06,
-            "meta_claims_purch": 5,
-            "meta_revenue": 493.75,
-            "meta_roas": 1.4,
-            "shopify_orders": 5,
-            "shopify_revenue": 493.75,
-            "shopify_roas": 1.4,
-            "shopify_cpa": 70.41,
+            "meta_spend": 352.53,
+            "meta_claims_purch": 7,
+            "meta_revenue": 816.65,
+            "meta_roas": 2.32,
+            "shopify_orders": 6,
+            "shopify_revenue": 732.7,
+            "shopify_roas": 2.08,
+            "shopify_cpa": 58.75,
             "order_names": [
-              "#6647",
               "#6659",
               "#6674",
               "#6685",
-              "#6692"
+              "#6692",
+              "#6719",
+              "#6723"
             ]
           },
           {
             "campaign": "BAR | Creative Test | Broad | US",
-            "meta_spend": 282.43,
-            "meta_claims_purch": 4,
-            "meta_revenue": 324.7,
-            "meta_roas": 1.15,
-            "shopify_orders": 3,
-            "shopify_revenue": 240.75,
-            "shopify_roas": 0.85,
-            "shopify_cpa": 94.14,
+            "meta_spend": 282.55,
+            "meta_claims_purch": 3,
+            "meta_revenue": 240.75,
+            "meta_roas": 0.85,
+            "shopify_orders": 2,
+            "shopify_revenue": 156.8,
+            "shopify_roas": 0.55,
+            "shopify_cpa": 141.28,
             "order_names": [
-              "#6652",
               "#6675",
               "#6688"
             ]
           },
           {
             "campaign": "BAR | Retargeting | US | Nov 2026",
-            "meta_spend": 250.14,
+            "meta_spend": 245.36,
             "meta_claims_purch": 2,
-            "meta_revenue": 241.9,
-            "meta_roas": 0.97,
+            "meta_revenue": 167.9,
+            "meta_roas": 0.68,
             "shopify_orders": 2,
-            "shopify_revenue": 241.9,
-            "shopify_roas": 0.97,
-            "shopify_cpa": 125.07,
+            "shopify_revenue": 167.9,
+            "shopify_roas": 0.68,
+            "shopify_cpa": 122.68,
             "order_names": [
-              "#6653",
-              "#6657"
+              "#6657",
+              "#6724"
             ]
           },
           {
             "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
-            "meta_spend": 144.25,
-            "meta_claims_purch": 3,
-            "meta_revenue": 251.85,
-            "meta_roas": 1.75,
+            "meta_spend": 144.14,
+            "meta_claims_purch": 4,
+            "meta_revenue": 335.8,
+            "meta_roas": 2.33,
             "shopify_orders": 1,
             "shopify_revenue": 83.95,
             "shopify_roas": 0.58,
-            "shopify_cpa": 144.25,
+            "shopify_cpa": 144.14,
             "order_names": [
               "#6681"
             ]
@@ -4890,9 +4905,9 @@
       },
       "30d": {
         "window": {
-          "start": "2026-11-29",
-          "end": "2026-12-28",
-          "label": "Nov 29 \u2013 Dec 28, 2026",
+          "start": "2026-11-30",
+          "end": "2026-12-29",
+          "label": "Nov 30 \u2013 Dec 29, 2026",
           "days": 30
         },
         "rows": [
@@ -4903,19 +4918,17 @@
               "Creative Test",
               "Prospecting"
             ],
-            "meta_spend": 2228.67,
-            "meta_claims_purch": 45,
-            "meta_revenue": 4694.8,
-            "meta_roas": 2.11,
-            "meta_cpa": 49.53,
+            "meta_spend": 2127.41,
+            "meta_claims_purch": 44,
+            "meta_revenue": 4760.85,
+            "meta_roas": 2.24,
+            "meta_cpa": 48.35,
             "shopify_orders": 22,
-            "shopify_revenue": 2128.1,
-            "shopify_roas": 0.95,
-            "shopify_cpa": 101.3,
+            "shopify_revenue": 2283.1,
+            "shopify_roas": 1.07,
+            "shopify_cpa": 96.7,
             "active": true,
             "order_names": [
-              "#6377",
-              "#6379",
               "#6391",
               "#6404",
               "#6425",
@@ -4935,7 +4948,9 @@
               "#6659",
               "#6674",
               "#6685",
-              "#6692"
+              "#6692",
+              "#6719",
+              "#6723"
             ],
             "meta_ad_names": [
               "IG Reel | Organic Winner 5.01x | Nov 14 2026",
@@ -4947,12 +4962,12 @@
                 "level": "campaign (CBO)",
                 "name": "Barreletix | Prospecting | CBO | US | May",
                 "daily_budget": 50.0,
-                "avg_daily_spend_7d": 50.29,
+                "avg_daily_spend_7d": 50.36,
                 "shared_with_creatives": 1
               }
             ],
             "daily_budget": 50.0,
-            "budget_avg_daily_spend_7d": 50.29
+            "budget_avg_daily_spend_7d": 50.36
           },
           {
             "ad": "Upgrade Your Grip",
@@ -4961,18 +4976,17 @@
               "Creative Test",
               "Other"
             ],
-            "meta_spend": 952.2,
+            "meta_spend": 928.0,
             "meta_claims_purch": 26,
             "meta_revenue": 2298.89,
-            "meta_roas": 2.41,
-            "meta_cpa": 36.62,
+            "meta_roas": 2.48,
+            "meta_cpa": 35.69,
             "shopify_orders": 15,
             "shopify_revenue": 1474.59,
-            "shopify_roas": 1.55,
-            "shopify_cpa": 63.48,
+            "shopify_roas": 1.59,
+            "shopify_cpa": 61.87,
             "active": true,
             "order_names": [
-              "#6376",
               "#6394",
               "#6429",
               "#6457",
@@ -4986,7 +5000,8 @@
               "#6597",
               "#6624",
               "#6653",
-              "#6657"
+              "#6657",
+              "#6724"
             ],
             "meta_ad_names": [
               "IG Reel | Upgrade Your Grip | Feb 2026",
@@ -4998,12 +5013,12 @@
                 "level": "campaign (CBO)",
                 "name": "BAR | Retargeting | US | Nov 2026",
                 "daily_budget": 35.0,
-                "avg_daily_spend_7d": 35.73,
+                "avg_daily_spend_7d": 35.05,
                 "shared_with_creatives": 2
               }
             ],
             "daily_budget": 35.0,
-            "budget_avg_daily_spend_7d": 35.73
+            "budget_avg_daily_spend_7d": 35.05
           },
           {
             "ad": "Your Pilates Grip Upgrade",
@@ -5011,15 +5026,15 @@
             "ad_sets": [
               "Creative Test"
             ],
-            "meta_spend": 784.26,
+            "meta_spend": 828.42,
             "meta_claims_purch": 18,
             "meta_revenue": 1897.8,
-            "meta_roas": 2.42,
-            "meta_cpa": 43.57,
+            "meta_roas": 2.29,
+            "meta_cpa": 46.02,
             "shopify_orders": 7,
             "shopify_revenue": 788.6,
-            "shopify_roas": 1.01,
-            "shopify_cpa": 112.04,
+            "shopify_roas": 0.95,
+            "shopify_cpa": 118.35,
             "active": true,
             "order_names": [
               "#6568",
@@ -5039,12 +5054,12 @@
                 "level": "ad set",
                 "name": "Broad | Men + Women 18-65+ | US",
                 "daily_budget": 40.0,
-                "avg_daily_spend_7d": 40.35,
+                "avg_daily_spend_7d": 40.36,
                 "shared_with_creatives": 1
               }
             ],
             "daily_budget": 40.0,
-            "budget_avg_daily_spend_7d": 40.35
+            "budget_avg_daily_spend_7d": 40.36
           },
           {
             "ad": "Buy 2 Save 10%",
@@ -5052,15 +5067,15 @@
             "ad_sets": [
               "Other"
             ],
-            "meta_spend": 474.21,
-            "meta_claims_purch": 9,
-            "meta_revenue": 1142.65,
-            "meta_roas": 2.41,
-            "meta_cpa": 52.69,
+            "meta_spend": 494.64,
+            "meta_claims_purch": 10,
+            "meta_revenue": 1226.6,
+            "meta_roas": 2.48,
+            "meta_cpa": 49.46,
             "shopify_orders": 3,
             "shopify_revenue": 463.9,
-            "shopify_roas": 0.98,
-            "shopify_cpa": 158.07,
+            "shopify_roas": 0.94,
+            "shopify_cpa": 164.88,
             "active": true,
             "order_names": [
               "#6565",
@@ -5076,12 +5091,12 @@
                 "level": "campaign (CBO)",
                 "name": "BAR | Two-Pair Offer Test | US | Nov 2026",
                 "daily_budget": 20.0,
-                "avg_daily_spend_7d": 20.61,
+                "avg_daily_spend_7d": 20.59,
                 "shared_with_creatives": 1
               }
             ],
             "daily_budget": 20.0,
-            "budget_avg_daily_spend_7d": 20.61
+            "budget_avg_daily_spend_7d": 20.59
           },
           {
             "ad": "Buy 2 Save 15%",
@@ -5089,18 +5104,17 @@
             "ad_sets": [
               "Other"
             ],
-            "meta_spend": 286.07,
-            "meta_claims_purch": 5,
-            "meta_revenue": 471.55,
+            "meta_spend": 235.02,
+            "meta_claims_purch": 4,
+            "meta_revenue": 387.6,
             "meta_roas": 1.65,
-            "meta_cpa": 57.21,
-            "shopify_orders": 2,
-            "shopify_revenue": 167.9,
-            "shopify_roas": 0.59,
-            "shopify_cpa": 143.03,
+            "meta_cpa": 58.76,
+            "shopify_orders": 1,
+            "shopify_revenue": 83.95,
+            "shopify_roas": 0.36,
+            "shopify_cpa": 235.02,
             "active": true,
             "order_names": [
-              "#6386",
               "#6453"
             ],
             "meta_ad_names": [
@@ -5117,7 +5131,7 @@
             "ad_sets": [
               "Other"
             ],
-            "meta_spend": 85.88,
+            "meta_spend": 91.06,
             "meta_claims_purch": 0,
             "meta_revenue": 0.0,
             "meta_roas": 0.0,
@@ -5137,12 +5151,12 @@
                 "level": "campaign (CBO)",
                 "name": "BAR | Retargeting | US | Nov 2026",
                 "daily_budget": 35.0,
-                "avg_daily_spend_7d": 35.73,
+                "avg_daily_spend_7d": 35.05,
                 "shared_with_creatives": 2
               }
             ],
             "daily_budget": 35.0,
-            "budget_avg_daily_spend_7d": 35.73
+            "budget_avg_daily_spend_7d": 35.05
           },
           {
             "ad": "Better Grip, Better Performance",
@@ -5197,30 +5211,28 @@
         ],
         "totals": {
           "ad": "Total",
-          "meta_spend": 4882.58,
-          "meta_claims_purch": 103,
-          "meta_revenue": 10505.69,
-          "meta_roas": 2.15,
-          "meta_cpa": 47.4,
-          "shopify_orders": 50,
-          "shopify_revenue": 5222.89,
-          "shopify_roas": 1.07,
-          "shopify_cpa": 97.65
+          "meta_spend": 4775.84,
+          "meta_claims_purch": 102,
+          "meta_revenue": 10571.74,
+          "meta_roas": 2.21,
+          "meta_cpa": 46.82,
+          "shopify_orders": 49,
+          "shopify_revenue": 5293.94,
+          "shopify_roas": 1.11,
+          "shopify_cpa": 97.47
         },
         "campaigns": [
           {
             "campaign": "Barreletix | Prospecting | CBO | US | May",
-            "meta_spend": 1775.88,
+            "meta_spend": 1747.6,
             "meta_claims_purch": 39,
-            "meta_revenue": 4197.2,
-            "meta_roas": 2.36,
+            "meta_revenue": 4352.2,
+            "meta_roas": 2.49,
             "shopify_orders": 18,
-            "shopify_revenue": 1792.3,
-            "shopify_roas": 1.01,
-            "shopify_cpa": 98.66,
+            "shopify_revenue": 1947.3,
+            "shopify_roas": 1.11,
+            "shopify_cpa": 97.09,
             "order_names": [
-              "#6377",
-              "#6379",
               "#6428",
               "#6476",
               "#6485",
@@ -5236,19 +5248,21 @@
               "#6659",
               "#6674",
               "#6685",
-              "#6692"
+              "#6692",
+              "#6719",
+              "#6723"
             ]
           },
           {
             "campaign": "BAR | Creative Test | Broad | US",
-            "meta_spend": 1358.13,
-            "meta_claims_purch": 24,
-            "meta_revenue": 2395.4,
+            "meta_spend": 1313.31,
+            "meta_claims_purch": 23,
+            "meta_revenue": 2306.45,
             "meta_roas": 1.76,
             "shopify_orders": 12,
             "shopify_revenue": 1324.2,
-            "shopify_roas": 0.98,
-            "shopify_cpa": 113.18,
+            "shopify_roas": 1.01,
+            "shopify_cpa": 109.44,
             "order_names": [
               "#6391",
               "#6404",
@@ -5266,16 +5280,15 @@
           },
           {
             "campaign": "BAR | Retargeting | US | Nov 2026",
-            "meta_spend": 988.29,
+            "meta_spend": 985.27,
             "meta_claims_purch": 26,
             "meta_revenue": 2298.89,
             "meta_roas": 2.33,
             "shopify_orders": 15,
             "shopify_revenue": 1474.59,
-            "shopify_roas": 1.49,
-            "shopify_cpa": 65.89,
+            "shopify_roas": 1.5,
+            "shopify_cpa": 65.68,
             "order_names": [
-              "#6376",
               "#6394",
               "#6429",
               "#6457",
@@ -5289,21 +5302,21 @@
               "#6597",
               "#6624",
               "#6653",
-              "#6657"
+              "#6657",
+              "#6724"
             ]
           },
           {
             "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
-            "meta_spend": 760.28,
+            "meta_spend": 729.66,
             "meta_claims_purch": 14,
             "meta_revenue": 1614.2,
-            "meta_roas": 2.12,
-            "shopify_orders": 5,
-            "shopify_revenue": 631.8,
-            "shopify_roas": 0.83,
-            "shopify_cpa": 152.06,
+            "meta_roas": 2.21,
+            "shopify_orders": 4,
+            "shopify_revenue": 547.85,
+            "shopify_roas": 0.75,
+            "shopify_cpa": 182.41,
             "order_names": [
-              "#6386",
               "#6453",
               "#6565",
               "#6632",
@@ -5313,159 +5326,6 @@
         ]
       },
       "by_day": {
-        "2026-11-29": {
-          "window": {
-            "start": "2026-11-29",
-            "end": "2026-11-29",
-            "label": "Sun Nov 29, 2026",
-            "days": 1
-          },
-          "rows": [
-            {
-              "ad": "Organic Winner 5.01x",
-              "ad_set": "Creative Test + Prospecting",
-              "ad_sets": [
-                "Creative Test",
-                "Prospecting"
-              ],
-              "meta_spend": 157.85,
-              "meta_claims_purch": 4,
-              "meta_revenue": 340.8,
-              "meta_roas": 2.16,
-              "meta_cpa": 39.46,
-              "shopify_orders": 2,
-              "shopify_revenue": 167.9,
-              "shopify_roas": 1.06,
-              "shopify_cpa": 78.92,
-              "active": true,
-              "order_names": [
-                "#6377",
-                "#6379"
-              ],
-              "meta_ad_names": [
-                "IG Reel | Organic Winner 5.01x | Nov 14 2026",
-                "IG Reel | Organic Winner 5.01x | Prospecting | Nov 18 2026"
-              ]
-            },
-            {
-              "ad": "Upgrade Your Grip",
-              "ad_set": "Creative Test + Other",
-              "ad_sets": [
-                "Creative Test",
-                "Other"
-              ],
-              "meta_spend": 58.53,
-              "meta_claims_purch": 1,
-              "meta_revenue": 83.95,
-              "meta_roas": 1.43,
-              "meta_cpa": 58.53,
-              "shopify_orders": 1,
-              "shopify_revenue": 83.95,
-              "shopify_roas": 1.43,
-              "shopify_cpa": 58.53,
-              "active": true,
-              "order_names": [
-                "#6376"
-              ],
-              "meta_ad_names": [
-                "IG Reel | Upgrade Your Grip | Feb 2026",
-                "RT | Upgrade Your Grip | Video | Nov 2026"
-              ]
-            },
-            {
-              "ad": "Buy 2 Save 15%",
-              "ad_set": "Other",
-              "ad_sets": [
-                "Other"
-              ],
-              "meta_spend": 51.05,
-              "meta_claims_purch": 1,
-              "meta_revenue": 83.95,
-              "meta_roas": 1.64,
-              "meta_cpa": 51.05,
-              "shopify_orders": 1,
-              "shopify_revenue": 83.95,
-              "shopify_roas": 1.64,
-              "shopify_cpa": 51.05,
-              "active": true,
-              "order_names": [
-                "#6386"
-              ],
-              "meta_ad_names": [
-                "Video | Buy 2 Save 15% | 2FOR15 | Nov 2026"
-              ]
-            }
-          ],
-          "totals": {
-            "ad": "Total",
-            "meta_spend": 267.43,
-            "meta_claims_purch": 6,
-            "meta_revenue": 508.7,
-            "meta_roas": 1.9,
-            "meta_cpa": 44.57,
-            "shopify_orders": 4,
-            "shopify_revenue": 335.8,
-            "shopify_roas": 1.26,
-            "shopify_cpa": 66.86
-          },
-          "campaigns": [
-            {
-              "campaign": "BAR | Creative Test | Broad | US",
-              "meta_spend": 88.98,
-              "meta_claims_purch": 1,
-              "meta_revenue": 88.95,
-              "meta_roas": 1.0,
-              "shopify_orders": 0,
-              "shopify_revenue": 0.0,
-              "shopify_roas": 0.0,
-              "shopify_cpa": null,
-              "order_names": []
-            },
-            {
-              "campaign": "Barreletix | Prospecting | CBO | US | May",
-              "meta_spend": 84.87,
-              "meta_claims_purch": 3,
-              "meta_revenue": 251.85,
-              "meta_roas": 2.97,
-              "shopify_orders": 2,
-              "shopify_revenue": 167.9,
-              "shopify_roas": 1.98,
-              "shopify_cpa": 42.44,
-              "order_names": [
-                "#6377",
-                "#6379"
-              ]
-            },
-            {
-              "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
-              "meta_spend": 51.05,
-              "meta_claims_purch": 1,
-              "meta_revenue": 83.95,
-              "meta_roas": 1.64,
-              "shopify_orders": 1,
-              "shopify_revenue": 83.95,
-              "shopify_roas": 1.64,
-              "shopify_cpa": 51.05,
-              "order_names": [
-                "#6386"
-              ]
-            },
-            {
-              "campaign": "BAR | Retargeting | US | Nov 2026",
-              "meta_spend": 42.53,
-              "meta_claims_purch": 1,
-              "meta_revenue": 83.95,
-              "meta_roas": 1.97,
-              "shopify_orders": 1,
-              "shopify_revenue": 83.95,
-              "shopify_roas": 1.97,
-              "shopify_cpa": 42.53,
-              "order_names": [
-                "#6376"
-              ]
-            }
-          ]
-        },
         "2026-11-30": {
           "window": {
             "start": "2026-11-30",
@@ -10154,19 +10014,7 @@
               ],
               "meta_ad_names": [
                 "IG Reel | Organic Winner 5.01x | Prospecting | Nov 18 2026"
-              ],
-              "active_now": true,
-              "budgets": [
-                {
-                  "level": "campaign (CBO)",
-                  "name": "Barreletix | Prospecting | CBO | US | May",
-                  "daily_budget": 50.0,
-                  "avg_daily_spend_7d": 50.29,
-                  "shared_with_creatives": 1
-                }
-              ],
-              "daily_budget": 50.0,
-              "budget_avg_daily_spend_7d": 50.29
+              ]
             },
             {
               "ad": "Your Pilates Grip Upgrade",
@@ -10187,19 +10035,7 @@
               "order_names": [],
               "meta_ad_names": [
                 "Video | Your Pilates Grip Upgrade | Reformer | Dec 2026"
-              ],
-              "active_now": true,
-              "budgets": [
-                {
-                  "level": "ad set",
-                  "name": "Broad | Men + Women 18-65+ | US",
-                  "daily_budget": 40.0,
-                  "avg_daily_spend_7d": 40.35,
-                  "shared_with_creatives": 1
-                }
-              ],
-              "daily_budget": 40.0,
-              "budget_avg_daily_spend_7d": 40.35
+              ]
             },
             {
               "ad": "Upgrade Your Grip",
@@ -10220,19 +10056,7 @@
               "order_names": [],
               "meta_ad_names": [
                 "RT | Upgrade Your Grip | Video | Nov 2026"
-              ],
-              "active_now": true,
-              "budgets": [
-                {
-                  "level": "campaign (CBO)",
-                  "name": "BAR | Retargeting | US | Nov 2026",
-                  "daily_budget": 35.0,
-                  "avg_daily_spend_7d": 35.73,
-                  "shared_with_creatives": 2
-                }
-              ],
-              "daily_budget": 35.0,
-              "budget_avg_daily_spend_7d": 35.73
+              ]
             },
             {
               "ad": "Buy 2 Save 10%",
@@ -10253,19 +10077,7 @@
               "order_names": [],
               "meta_ad_names": [
                 "Video | Buy 2 Save 10% | SAVE2 | Dec 2026"
-              ],
-              "active_now": true,
-              "budgets": [
-                {
-                  "level": "campaign (CBO)",
-                  "name": "BAR | Two-Pair Offer Test | US | Nov 2026",
-                  "daily_budget": 20.0,
-                  "avg_daily_spend_7d": 20.61,
-                  "shared_with_creatives": 1
-                }
-              ],
-              "daily_budget": 20.0,
-              "budget_avg_daily_spend_7d": 20.61
+              ]
             },
             {
               "ad": "Performance Skin",
@@ -10286,19 +10098,7 @@
               "order_names": [],
               "meta_ad_names": [
                 "RT | Performance Skin | IG Reel | Dec 2026"
-              ],
-              "active_now": true,
-              "budgets": [
-                {
-                  "level": "campaign (CBO)",
-                  "name": "BAR | Retargeting | US | Nov 2026",
-                  "daily_budget": 35.0,
-                  "avg_daily_spend_7d": 35.73,
-                  "shared_with_creatives": 2
-                }
-              ],
-              "daily_budget": 35.0,
-              "budget_avg_daily_spend_7d": 35.73
+              ]
             }
           ],
           "totals": {
@@ -10380,18 +10180,19 @@
               "ad_sets": [
                 "Prospecting"
               ],
-              "meta_spend": 43.84,
-              "meta_claims_purch": 2,
-              "meta_revenue": 241.9,
-              "meta_roas": 5.52,
-              "meta_cpa": 21.92,
-              "shopify_orders": 1,
-              "shopify_revenue": 157.95,
-              "shopify_roas": 3.6,
-              "shopify_cpa": 43.84,
+              "meta_spend": 56.59,
+              "meta_claims_purch": 3,
+              "meta_revenue": 406.85,
+              "meta_roas": 7.19,
+              "meta_cpa": 18.86,
+              "shopify_orders": 2,
+              "shopify_revenue": 322.9,
+              "shopify_roas": 5.71,
+              "shopify_cpa": 28.3,
               "active": true,
               "order_names": [
-                "#6719"
+                "#6719",
+                "#6723"
               ],
               "meta_ad_names": [
                 "IG Reel | Organic Winner 5.01x | Prospecting | Nov 18 2026"
@@ -10402,12 +10203,12 @@
                   "level": "campaign (CBO)",
                   "name": "Barreletix | Prospecting | CBO | US | May",
                   "daily_budget": 50.0,
-                  "avg_daily_spend_7d": 50.29,
+                  "avg_daily_spend_7d": 50.36,
                   "shared_with_creatives": 1
                 }
               ],
               "daily_budget": 50.0,
-              "budget_avg_daily_spend_7d": 50.29
+              "budget_avg_daily_spend_7d": 50.36
             },
             {
               "ad": "Your Pilates Grip Upgrade",
@@ -10415,7 +10216,7 @@
               "ad_sets": [
                 "Creative Test"
               ],
-              "meta_spend": 33.57,
+              "meta_spend": 44.16,
               "meta_claims_purch": 0,
               "meta_revenue": 0.0,
               "meta_roas": 0.0,
@@ -10435,12 +10236,12 @@
                   "level": "ad set",
                   "name": "Broad | Men + Women 18-65+ | US",
                   "daily_budget": 40.0,
-                  "avg_daily_spend_7d": 40.35,
+                  "avg_daily_spend_7d": 40.36,
                   "shared_with_creatives": 1
                 }
               ],
               "daily_budget": 40.0,
-              "budget_avg_daily_spend_7d": 40.35
+              "budget_avg_daily_spend_7d": 40.36
             },
             {
               "ad": "Upgrade Your Grip",
@@ -10448,17 +10249,19 @@
               "ad_sets": [
                 "Other"
               ],
-              "meta_spend": 24.36,
-              "meta_claims_purch": 0,
-              "meta_revenue": 0.0,
-              "meta_roas": 0.0,
-              "meta_cpa": null,
-              "shopify_orders": 0,
-              "shopify_revenue": 0.0,
-              "shopify_roas": 0.0,
-              "shopify_cpa": null,
+              "meta_spend": 34.33,
+              "meta_claims_purch": 1,
+              "meta_revenue": 83.95,
+              "meta_roas": 2.45,
+              "meta_cpa": 34.33,
+              "shopify_orders": 1,
+              "shopify_revenue": 83.95,
+              "shopify_roas": 2.45,
+              "shopify_cpa": 34.33,
               "active": true,
-              "order_names": [],
+              "order_names": [
+                "#6724"
+              ],
               "meta_ad_names": [
                 "RT | Upgrade Your Grip | Video | Nov 2026"
               ],
@@ -10468,12 +10271,12 @@
                   "level": "campaign (CBO)",
                   "name": "BAR | Retargeting | US | Nov 2026",
                   "daily_budget": 35.0,
-                  "avg_daily_spend_7d": 35.73,
+                  "avg_daily_spend_7d": 35.05,
                   "shared_with_creatives": 2
                 }
               ],
               "daily_budget": 35.0,
-              "budget_avg_daily_spend_7d": 35.73
+              "budget_avg_daily_spend_7d": 35.05
             },
             {
               "ad": "Buy 2 Save 10%",
@@ -10481,11 +10284,11 @@
               "ad_sets": [
                 "Other"
               ],
-              "meta_spend": 16.4,
+              "meta_spend": 20.43,
               "meta_claims_purch": 1,
               "meta_revenue": 83.95,
-              "meta_roas": 5.12,
-              "meta_cpa": 16.4,
+              "meta_roas": 4.11,
+              "meta_cpa": 20.43,
               "shopify_orders": 0,
               "shopify_revenue": 0.0,
               "shopify_roas": 0.0,
@@ -10501,12 +10304,12 @@
                   "level": "campaign (CBO)",
                   "name": "BAR | Two-Pair Offer Test | US | Nov 2026",
                   "daily_budget": 20.0,
-                  "avg_daily_spend_7d": 20.61,
+                  "avg_daily_spend_7d": 20.59,
                   "shared_with_creatives": 1
                 }
               ],
               "daily_budget": 20.0,
-              "budget_avg_daily_spend_7d": 20.61
+              "budget_avg_daily_spend_7d": 20.59
             },
             {
               "ad": "Performance Skin",
@@ -10514,7 +10317,7 @@
               "ad_sets": [
                 "Other"
               ],
-              "meta_spend": 3.49,
+              "meta_spend": 5.18,
               "meta_claims_purch": 0,
               "meta_revenue": 0.0,
               "meta_roas": 0.0,
@@ -10534,44 +10337,45 @@
                   "level": "campaign (CBO)",
                   "name": "BAR | Retargeting | US | Nov 2026",
                   "daily_budget": 35.0,
-                  "avg_daily_spend_7d": 35.73,
+                  "avg_daily_spend_7d": 35.05,
                   "shared_with_creatives": 2
                 }
               ],
               "daily_budget": 35.0,
-              "budget_avg_daily_spend_7d": 35.73
+              "budget_avg_daily_spend_7d": 35.05
             }
           ],
           "totals": {
             "ad": "Total",
-            "meta_spend": 121.66,
-            "meta_claims_purch": 3,
-            "meta_revenue": 325.85,
-            "meta_roas": 2.68,
-            "meta_cpa": 40.55,
-            "shopify_orders": 1,
-            "shopify_revenue": 157.95,
-            "shopify_roas": 1.3,
-            "shopify_cpa": 121.66
+            "meta_spend": 160.69,
+            "meta_claims_purch": 5,
+            "meta_revenue": 574.75,
+            "meta_roas": 3.58,
+            "meta_cpa": 32.14,
+            "shopify_orders": 3,
+            "shopify_revenue": 406.85,
+            "shopify_roas": 2.53,
+            "shopify_cpa": 53.56
           },
           "campaigns": [
             {
               "campaign": "Barreletix | Prospecting | CBO | US | May",
-              "meta_spend": 43.84,
-              "meta_claims_purch": 2,
-              "meta_revenue": 241.9,
-              "meta_roas": 5.52,
-              "shopify_orders": 1,
-              "shopify_revenue": 157.95,
-              "shopify_roas": 3.6,
-              "shopify_cpa": 43.84,
+              "meta_spend": 56.59,
+              "meta_claims_purch": 3,
+              "meta_revenue": 406.85,
+              "meta_roas": 7.19,
+              "shopify_orders": 2,
+              "shopify_revenue": 322.9,
+              "shopify_roas": 5.71,
+              "shopify_cpa": 28.3,
               "order_names": [
-                "#6719"
+                "#6719",
+                "#6723"
               ]
             },
             {
               "campaign": "BAR | Creative Test | Broad | US",
-              "meta_spend": 33.57,
+              "meta_spend": 44.16,
               "meta_claims_purch": 0,
               "meta_revenue": 0.0,
               "meta_roas": 0.0,
@@ -10583,7 +10387,242 @@
             },
             {
               "campaign": "BAR | Retargeting | US | Nov 2026",
-              "meta_spend": 27.85,
+              "meta_spend": 39.51,
+              "meta_claims_purch": 1,
+              "meta_revenue": 83.95,
+              "meta_roas": 2.12,
+              "shopify_orders": 1,
+              "shopify_revenue": 83.95,
+              "shopify_roas": 2.12,
+              "shopify_cpa": 39.51,
+              "order_names": [
+                "#6724"
+              ]
+            },
+            {
+              "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
+              "meta_spend": 20.43,
+              "meta_claims_purch": 1,
+              "meta_revenue": 83.95,
+              "meta_roas": 4.11,
+              "shopify_orders": 0,
+              "shopify_revenue": 0.0,
+              "shopify_roas": 0.0,
+              "shopify_cpa": null,
+              "order_names": []
+            }
+          ]
+        },
+        "2026-12-30": {
+          "window": {
+            "start": "2026-12-30",
+            "end": "2026-12-30",
+            "label": "Wed Dec 30, 2026",
+            "days": 1
+          },
+          "rows": [
+            {
+              "ad": "Organic Winner 5.01x",
+              "ad_set": "Prospecting",
+              "ad_sets": [
+                "Prospecting"
+              ],
+              "meta_spend": 22.58,
+              "meta_claims_purch": 2,
+              "meta_revenue": 167.9,
+              "meta_roas": 7.44,
+              "meta_cpa": 11.29,
+              "shopify_orders": 2,
+              "shopify_revenue": 167.9,
+              "shopify_roas": 7.44,
+              "shopify_cpa": 11.29,
+              "active": true,
+              "order_names": [
+                "#6725",
+                "#6730"
+              ],
+              "meta_ad_names": [
+                "IG Reel | Organic Winner 5.01x | Prospecting | Nov 18 2026"
+              ],
+              "active_now": true,
+              "budgets": [
+                {
+                  "level": "campaign (CBO)",
+                  "name": "Barreletix | Prospecting | CBO | US | May",
+                  "daily_budget": 50.0,
+                  "avg_daily_spend_7d": 50.36,
+                  "shared_with_creatives": 1
+                }
+              ],
+              "daily_budget": 50.0,
+              "budget_avg_daily_spend_7d": 50.36
+            },
+            {
+              "ad": "Your Pilates Grip Upgrade",
+              "ad_set": "Creative Test",
+              "ad_sets": [
+                "Creative Test"
+              ],
+              "meta_spend": 20.62,
+              "meta_claims_purch": 0,
+              "meta_revenue": 0.0,
+              "meta_roas": 0.0,
+              "meta_cpa": null,
+              "shopify_orders": 0,
+              "shopify_revenue": 0.0,
+              "shopify_roas": 0.0,
+              "shopify_cpa": null,
+              "active": true,
+              "order_names": [],
+              "meta_ad_names": [
+                "Video | Your Pilates Grip Upgrade | Reformer | Dec 2026"
+              ],
+              "active_now": true,
+              "budgets": [
+                {
+                  "level": "ad set",
+                  "name": "Broad | Men + Women 18-65+ | US",
+                  "daily_budget": 40.0,
+                  "avg_daily_spend_7d": 40.36,
+                  "shared_with_creatives": 1
+                }
+              ],
+              "daily_budget": 40.0,
+              "budget_avg_daily_spend_7d": 40.36
+            },
+            {
+              "ad": "Upgrade Your Grip",
+              "ad_set": "Other",
+              "ad_sets": [
+                "Other"
+              ],
+              "meta_spend": 16.76,
+              "meta_claims_purch": 1,
+              "meta_revenue": 83.95,
+              "meta_roas": 5.01,
+              "meta_cpa": 16.76,
+              "shopify_orders": 1,
+              "shopify_revenue": 83.95,
+              "shopify_roas": 5.01,
+              "shopify_cpa": 16.76,
+              "active": true,
+              "order_names": [
+                "#6728"
+              ],
+              "meta_ad_names": [
+                "RT | Upgrade Your Grip | Video | Nov 2026"
+              ],
+              "active_now": true,
+              "budgets": [
+                {
+                  "level": "campaign (CBO)",
+                  "name": "BAR | Retargeting | US | Nov 2026",
+                  "daily_budget": 35.0,
+                  "avg_daily_spend_7d": 35.05,
+                  "shared_with_creatives": 2
+                }
+              ],
+              "daily_budget": 35.0,
+              "budget_avg_daily_spend_7d": 35.05
+            },
+            {
+              "ad": "Buy 2 Save 10%",
+              "ad_set": "Other",
+              "ad_sets": [
+                "Other"
+              ],
+              "meta_spend": 9.97,
+              "meta_claims_purch": 0,
+              "meta_revenue": 0.0,
+              "meta_roas": 0.0,
+              "meta_cpa": null,
+              "shopify_orders": 0,
+              "shopify_revenue": 0.0,
+              "shopify_roas": 0.0,
+              "shopify_cpa": null,
+              "active": true,
+              "order_names": [],
+              "meta_ad_names": [
+                "Video | Buy 2 Save 10% | SAVE2 | Dec 2026"
+              ],
+              "active_now": true,
+              "budgets": [
+                {
+                  "level": "campaign (CBO)",
+                  "name": "BAR | Two-Pair Offer Test | US | Nov 2026",
+                  "daily_budget": 20.0,
+                  "avg_daily_spend_7d": 20.59,
+                  "shared_with_creatives": 1
+                }
+              ],
+              "daily_budget": 20.0,
+              "budget_avg_daily_spend_7d": 20.59
+            },
+            {
+              "ad": "Performance Skin",
+              "ad_set": "Other",
+              "ad_sets": [
+                "Other"
+              ],
+              "meta_spend": 2.59,
+              "meta_claims_purch": 0,
+              "meta_revenue": 0.0,
+              "meta_roas": 0.0,
+              "meta_cpa": null,
+              "shopify_orders": 0,
+              "shopify_revenue": 0.0,
+              "shopify_roas": 0.0,
+              "shopify_cpa": null,
+              "active": true,
+              "order_names": [],
+              "meta_ad_names": [
+                "RT | Performance Skin | IG Reel | Dec 2026"
+              ],
+              "active_now": true,
+              "budgets": [
+                {
+                  "level": "campaign (CBO)",
+                  "name": "BAR | Retargeting | US | Nov 2026",
+                  "daily_budget": 35.0,
+                  "avg_daily_spend_7d": 35.05,
+                  "shared_with_creatives": 2
+                }
+              ],
+              "daily_budget": 35.0,
+              "budget_avg_daily_spend_7d": 35.05
+            }
+          ],
+          "totals": {
+            "ad": "Total",
+            "meta_spend": 72.52,
+            "meta_claims_purch": 3,
+            "meta_revenue": 251.85,
+            "meta_roas": 3.47,
+            "meta_cpa": 24.17,
+            "shopify_orders": 3,
+            "shopify_revenue": 251.85,
+            "shopify_roas": 3.47,
+            "shopify_cpa": 24.17
+          },
+          "campaigns": [
+            {
+              "campaign": "Barreletix | Prospecting | CBO | US | May",
+              "meta_spend": 22.58,
+              "meta_claims_purch": 2,
+              "meta_revenue": 167.9,
+              "meta_roas": 7.44,
+              "shopify_orders": 2,
+              "shopify_revenue": 167.9,
+              "shopify_roas": 7.44,
+              "shopify_cpa": 11.29,
+              "order_names": [
+                "#6725",
+                "#6730"
+              ]
+            },
+            {
+              "campaign": "BAR | Creative Test | Broad | US",
+              "meta_spend": 20.62,
               "meta_claims_purch": 0,
               "meta_revenue": 0.0,
               "meta_roas": 0.0,
@@ -10594,11 +10633,25 @@
               "order_names": []
             },
             {
-              "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
-              "meta_spend": 16.4,
+              "campaign": "BAR | Retargeting | US | Nov 2026",
+              "meta_spend": 19.35,
               "meta_claims_purch": 1,
               "meta_revenue": 83.95,
-              "meta_roas": 5.12,
+              "meta_roas": 4.34,
+              "shopify_orders": 1,
+              "shopify_revenue": 83.95,
+              "shopify_roas": 4.34,
+              "shopify_cpa": 19.35,
+              "order_names": [
+                "#6728"
+              ]
+            },
+            {
+              "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
+              "meta_spend": 9.97,
+              "meta_claims_purch": 0,
+              "meta_revenue": 0.0,
+              "meta_roas": 0.0,
               "shopify_orders": 0,
               "shopify_revenue": 0.0,
               "shopify_roas": 0.0,
@@ -10616,6 +10669,30 @@
       "error": null,
       "today": {
         "window": {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "label": "Wed Dec 30, 2026"
+        },
+        "rows": [
+          {
+            "ad": "Barreletics | PMax | US | Test",
+            "spend": 43.19,
+            "platform_purch": 1.0,
+            "platform_revenue": 125.8,
+            "platform_roas": 2.91,
+            "platform_cpa": 43.19,
+            "shopify_orders": 1,
+            "shopify_revenue": 83.95,
+            "shopify_roas": 1.94,
+            "shopify_cpa": 43.19,
+            "order_names": [
+              "#6729"
+            ]
+          }
+        ]
+      },
+      "yesterday": {
+        "window": {
           "start": "2026-12-29",
           "end": "2026-12-29",
           "label": "Tue Dec 29, 2026"
@@ -10623,68 +10700,40 @@
         "rows": [
           {
             "ad": "Barreletics | PMax | US | Test",
-            "spend": 63.04,
+            "spend": 85.52,
             "platform_purch": 1.0,
             "platform_revenue": 74.0,
-            "platform_roas": 1.17,
-            "platform_cpa": 63.04,
+            "platform_roas": 0.87,
+            "platform_cpa": 85.52,
             "shopify_orders": 1,
             "shopify_revenue": 83.95,
-            "shopify_roas": 1.33,
-            "shopify_cpa": 63.04,
+            "shopify_roas": 0.98,
+            "shopify_cpa": 85.52,
             "order_names": [
               "#6721"
             ]
           }
         ]
       },
-      "yesterday": {
-        "window": {
-          "start": "2026-12-28",
-          "end": "2026-12-28",
-          "label": "Mon Dec 28, 2026"
-        },
-        "rows": [
-          {
-            "ad": "Barreletics | PMax | US | Test",
-            "spend": 106.17,
-            "platform_purch": 2.0,
-            "platform_revenue": 148.0,
-            "platform_roas": 1.39,
-            "platform_cpa": 53.09,
-            "shopify_orders": 2,
-            "shopify_revenue": 167.9,
-            "shopify_roas": 1.58,
-            "shopify_cpa": 53.09,
-            "order_names": [
-              "#6698",
-              "#6699"
-            ]
-          }
-        ]
-      },
       "7d": {
         "window": {
-          "start": "2026-12-22",
-          "end": "2026-12-28",
-          "label": "Dec 22 \u2013 Dec 28, 2026"
+          "start": "2026-12-23",
+          "end": "2026-12-29",
+          "label": "Dec 23 \u2013 Dec 29, 2026"
         },
         "rows": [
           {
             "ad": "Barreletics | PMax | US | Test",
-            "spend": 590.61,
-            "platform_purch": 16.0,
-            "platform_revenue": 1213.6,
-            "platform_roas": 2.05,
-            "platform_cpa": 36.91,
-            "shopify_orders": 15,
-            "shopify_revenue": 1378.15,
-            "shopify_roas": 2.33,
-            "shopify_cpa": 39.37,
+            "spend": 603.37,
+            "platform_purch": 14.0,
+            "platform_revenue": 1076.7,
+            "platform_roas": 1.78,
+            "platform_cpa": 43.1,
+            "shopify_orders": 13,
+            "shopify_revenue": 1214.35,
+            "shopify_roas": 2.01,
+            "shopify_cpa": 46.41,
             "order_names": [
-              "#6648",
-              "#6649",
-              "#6651",
               "#6662",
               "#6664",
               "#6665",
@@ -10696,34 +10745,31 @@
               "#6683",
               "#6690",
               "#6698",
-              "#6699"
+              "#6699",
+              "#6721"
             ]
           }
         ]
       },
       "30d": {
         "window": {
-          "start": "2026-11-29",
-          "end": "2026-12-28",
-          "label": "Nov 29 \u2013 Dec 28, 2026"
+          "start": "2026-11-30",
+          "end": "2026-12-29",
+          "label": "Nov 30 \u2013 Dec 29, 2026"
         },
         "rows": [
           {
             "ad": "Barreletics | PMax | US | Test",
-            "spend": 4995.47,
-            "platform_purch": 108.0,
-            "platform_revenue": 9204.2,
-            "platform_roas": 1.84,
-            "platform_cpa": 46.25,
-            "shopify_orders": 106,
-            "shopify_revenue": 10521.76,
-            "shopify_roas": 2.11,
-            "shopify_cpa": 47.13,
+            "spend": 4951.96,
+            "platform_purch": 105.0,
+            "platform_revenue": 8941.2,
+            "platform_roas": 1.81,
+            "platform_cpa": 47.16,
+            "shopify_orders": 103,
+            "shopify_revenue": 10223.91,
+            "shopify_roas": 2.06,
+            "shopify_cpa": 48.08,
             "order_names": [
-              "#6380",
-              "#6383",
-              "#6387",
-              "#6388",
               "#6393",
               "#6397",
               "#6398",
@@ -10825,40 +10871,14 @@
               "#6683",
               "#6690",
               "#6698",
-              "#6699"
+              "#6699",
+              "#6721"
             ]
           }
         ]
       },
       "daily_budget": 270,
       "by_day": {
-        "2026-11-29": {
-          "window": {
-            "start": "2026-11-29",
-            "end": "2026-11-29",
-            "label": "Sun Nov 29, 2026"
-          },
-          "rows": [
-            {
-              "ad": "Barreletics | PMax | US | Test",
-              "spend": 129.03,
-              "platform_purch": 4.0,
-              "platform_revenue": 337.0,
-              "platform_roas": 2.61,
-              "platform_cpa": 32.26,
-              "shopify_orders": 4,
-              "shopify_revenue": 381.8,
-              "shopify_roas": 2.96,
-              "shopify_cpa": 32.26,
-              "order_names": [
-                "#6380",
-                "#6383",
-                "#6387",
-                "#6388"
-              ]
-            }
-          ]
-        },
         "2026-11-30": {
           "window": {
             "start": "2026-11-30",
@@ -11636,17 +11656,41 @@
           "rows": [
             {
               "ad": "Barreletics | PMax | US | Test",
-              "spend": 63.04,
+              "spend": 85.52,
               "platform_purch": 1.0,
               "platform_revenue": 74.0,
-              "platform_roas": 1.17,
-              "platform_cpa": 63.04,
+              "platform_roas": 0.87,
+              "platform_cpa": 85.52,
               "shopify_orders": 1,
               "shopify_revenue": 83.95,
-              "shopify_roas": 1.33,
-              "shopify_cpa": 63.04,
+              "shopify_roas": 0.98,
+              "shopify_cpa": 85.52,
               "order_names": [
                 "#6721"
+              ]
+            }
+          ]
+        },
+        "2026-12-30": {
+          "window": {
+            "start": "2026-12-30",
+            "end": "2026-12-30",
+            "label": "Wed Dec 30, 2026"
+          },
+          "rows": [
+            {
+              "ad": "Barreletics | PMax | US | Test",
+              "spend": 43.19,
+              "platform_purch": 1.0,
+              "platform_revenue": 125.8,
+              "platform_roas": 2.91,
+              "platform_cpa": 43.19,
+              "shopify_orders": 1,
+              "shopify_revenue": 83.95,
+              "shopify_roas": 1.94,
+              "shopify_cpa": 43.19,
+              "order_names": [
+                "#6729"
               ]
             }
           ]
@@ -11658,6 +11702,33 @@
       "spend_through": "2026-12-02",
       "today": {
         "window": {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "label": "Wed Dec 30, 2026"
+        },
+        "missing_spend_days": [
+          "2026-12-30"
+        ],
+        "rows": [
+          {
+            "ad": "Pinterest (all campaigns)",
+            "spend": 0,
+            "platform_purch": 0,
+            "platform_revenue": 0,
+            "platform_roas": null,
+            "platform_cpa": null,
+            "shopify_orders": 1,
+            "shopify_revenue": 83.95,
+            "shopify_roas": null,
+            "shopify_cpa": 0.0,
+            "order_names": [
+              "#6727"
+            ]
+          }
+        ]
+      },
+      "yesterday": {
+        "window": {
           "start": "2026-12-29",
           "end": "2026-12-29",
           "label": "Tue Dec 29, 2026"
@@ -11667,31 +11738,20 @@
         ],
         "rows": []
       },
-      "yesterday": {
-        "window": {
-          "start": "2026-12-28",
-          "end": "2026-12-28",
-          "label": "Mon Dec 28, 2026"
-        },
-        "missing_spend_days": [
-          "2026-12-28"
-        ],
-        "rows": []
-      },
       "7d": {
         "window": {
-          "start": "2026-12-22",
-          "end": "2026-12-28",
-          "label": "Dec 22 \u2013 Dec 28, 2026"
+          "start": "2026-12-23",
+          "end": "2026-12-29",
+          "label": "Dec 23 \u2013 Dec 29, 2026"
         },
         "missing_spend_days": [
-          "2026-12-22",
           "2026-12-23",
           "2026-12-24",
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
-          "2026-12-28"
+          "2026-12-28",
+          "2026-12-29"
         ],
         "rows": [
           {
@@ -11714,9 +11774,9 @@
       },
       "30d": {
         "window": {
-          "start": "2026-11-29",
-          "end": "2026-12-28",
-          "label": "Nov 29 \u2013 Dec 28, 2026"
+          "start": "2026-11-30",
+          "end": "2026-12-29",
+          "label": "Nov 30 \u2013 Dec 29, 2026"
         },
         "missing_spend_days": [
           "2026-12-03",
@@ -11744,20 +11804,21 @@
           "2026-12-25",
           "2026-12-26",
           "2026-12-27",
-          "2026-12-28"
+          "2026-12-28",
+          "2026-12-29"
         ],
         "rows": [
           {
             "ad": "Pinterest (all campaigns)",
-            "spend": 79.64,
+            "spend": 59.04,
             "platform_purch": 0,
             "platform_revenue": 0,
             "platform_roas": 0.0,
             "platform_cpa": null,
             "shopify_orders": 3,
             "shopify_revenue": 330.85,
-            "shopify_roas": 4.15,
-            "shopify_cpa": 26.55,
+            "shopify_roas": 5.6,
+            "shopify_cpa": 19.68,
             "order_names": [
               "#6406",
               "#6663",
@@ -11769,29 +11830,6 @@
       "daily_budget": 20,
       "budget_note": "Winners campaign",
       "by_day": {
-        "2026-11-29": {
-          "window": {
-            "start": "2026-11-29",
-            "end": "2026-11-29",
-            "label": "Sun Nov 29, 2026"
-          },
-          "missing_spend_days": [],
-          "rows": [
-            {
-              "ad": "Pinterest (all campaigns)",
-              "spend": 20.6,
-              "platform_purch": 0,
-              "platform_revenue": 0,
-              "platform_roas": 0.0,
-              "platform_cpa": null,
-              "shopify_orders": 0,
-              "shopify_revenue": 0,
-              "shopify_roas": 0.0,
-              "shopify_cpa": null,
-              "order_names": []
-            }
-          ]
-        },
         "2026-11-30": {
           "window": {
             "start": "2026-11-30",
@@ -12191,13 +12229,40 @@
             "2026-12-29"
           ],
           "rows": []
+        },
+        "2026-12-30": {
+          "window": {
+            "start": "2026-12-30",
+            "end": "2026-12-30",
+            "label": "Wed Dec 30, 2026"
+          },
+          "missing_spend_days": [
+            "2026-12-30"
+          ],
+          "rows": [
+            {
+              "ad": "Pinterest (all campaigns)",
+              "spend": 0,
+              "platform_purch": 0,
+              "platform_revenue": 0,
+              "platform_roas": null,
+              "platform_cpa": null,
+              "shopify_orders": 1,
+              "shopify_revenue": 83.95,
+              "shopify_roas": null,
+              "shopify_cpa": 0.0,
+              "order_names": [
+                "#6727"
+              ]
+            }
+          ]
         }
       }
     },
-    "generated_at": "2026-12-29T21:00:48.544486-05:00"
+    "generated_at": "2026-12-30T14:47:45.462264-05:00"
   },
   "ads_connect": {
-    "generated_at": "2026-12-29T21:00:41.562973-05:00",
+    "generated_at": "2026-12-30T14:47:39.474273-05:00",
     "meta_read_only": true,
     "window_30d": {
       "start": "2026-12-01",
@@ -12470,7 +12535,7 @@
         "name": "BAR | CA | Instagram Engagers | 60D | Nov 2026",
         "subtype": "IG_BUSINESS",
         "approximate_count": 36300,
-        "approximate_count_lower_bound": 30900,
+        "approximate_count_lower_bound": 30800,
         "approximate_count_upper_bound": 36300,
         "retention_days": 60,
         "rule": {
@@ -12512,9 +12577,9 @@
         "id": "120251541430190396",
         "name": "BAR | CA | Facebook Engagers | 60D | Nov 2026",
         "subtype": "ENGAGEMENT",
-        "approximate_count": 9400,
-        "approximate_count_lower_bound": 8000,
-        "approximate_count_upper_bound": 9400,
+        "approximate_count": 9300,
+        "approximate_count_lower_bound": 7900,
+        "approximate_count_upper_bound": 9300,
         "retention_days": 60,
         "rule": {
           "inclusions": {
@@ -12634,36 +12699,36 @@
       }
     ],
     "prospecting_30d": {
-      "reach": 40288,
-      "impressions": 69563,
-      "inline_link_clicks": 1493,
-      "clicks": 2312,
-      "spend": 1668.23,
-      "landing_page_views": 2936,
-      "video_views_3s": 29078,
+      "reach": 40907,
+      "impressions": 70767,
+      "inline_link_clicks": 1526,
+      "clicks": 2352,
+      "spend": 1703.56,
+      "landing_page_views": 2996,
+      "video_views_3s": 29601,
       "video_thruplay": 0
     },
     "other_meta_30d": [
       {
         "campaign": "BAR | Creative Test | Broad | US",
-        "reach": 20508,
-        "impressions": 40177,
-        "inline_link_clicks": 804,
-        "clicks": 1239,
-        "spend": 1241.43,
-        "landing_page_views": 1574,
-        "video_views_3s": 15036,
+        "reach": 20738,
+        "impressions": 41099,
+        "inline_link_clicks": 816,
+        "clicks": 1257,
+        "spend": 1272.64,
+        "landing_page_views": 1596,
+        "video_views_3s": 15357,
         "video_thruplay": 0
       },
       {
         "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
-        "reach": 13284,
-        "impressions": 21371,
-        "inline_link_clicks": 542,
-        "clicks": 865,
-        "spend": 688.77,
-        "landing_page_views": 1054,
-        "video_views_3s": 8117,
+        "reach": 13528,
+        "impressions": 21921,
+        "inline_link_clicks": 561,
+        "clicks": 889,
+        "spend": 702.71,
+        "landing_page_views": 1088,
+        "video_views_3s": 8323,
         "video_thruplay": 0
       }
     ],
@@ -12672,77 +12737,77 @@
       "start": "2026-11-01",
       "end": "2026-12-30",
       "buckets": {
-        "meta_prospecting": 3223,
-        "meta_other_paid": 5559,
+        "meta_prospecting": 3236,
+        "meta_other_paid": 5645,
         "google_paid": 23,
         "pinterest_paid": 10,
-        "organic_direct_other": 19207
+        "organic_direct_other": 19485
       },
       "rows_sample": [
         {
           "channel": "Organic Social",
           "campaign": "(referral)",
-          "sessions": 4647
+          "sessions": 4767
         },
         {
           "channel": "Direct",
           "campaign": "(direct)",
-          "sessions": 4501
+          "sessions": 4595
         },
         {
           "channel": "Cross-network",
           "campaign": "Barreletics | PMax | US | Test",
-          "sessions": 3992
+          "sessions": 4032
         },
         {
           "channel": "Paid Social",
           "campaign": "Barreletix | Prospecting | CBO | US | May",
-          "sessions": 3046
+          "sessions": 3055
         },
         {
           "channel": "Organic Shopping",
           "campaign": "(referral)",
-          "sessions": 2683
+          "sessions": 2688
         },
         {
           "channel": "Paid Social",
           "campaign": "BAR | Creative Test | Broad | US",
-          "sessions": 2179
+          "sessions": 2195
         },
         {
           "channel": "Organic Search",
           "campaign": "(organic)",
-          "sessions": 1578
+          "sessions": 1583
         },
         {
           "channel": "Paid Social",
           "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
-          "sessions": 1267
+          "sessions": 1279
         },
         {
           "channel": "Paid Social",
           "campaign": "BAR | Retargeting | US | Nov 2026",
-          "sessions": 844
+          "sessions": 859
         },
         {
           "channel": "Paid Social",
           "campaign": "626760082398",
-          "sessions": 607
+          "sessions": 616
         },
         {
           "channel": "Paid Social",
           "campaign": "626760195958",
-          "sessions": 414
+          "sessions": 425
         },
         {
           "channel": "Unassigned",
           "campaign": "(not set)",
-          "sessions": 327
+          "sessions": 333
         },
         {
           "channel": "Organic Social",
           "campaign": "(not set)",
-          "sessions": 247
+          "sessions": 254
         },
         {
           "channel": "Email",
@@ -12752,7 +12817,7 @@
         {
           "channel": "Paid Other",
           "campaign": "Barreletix | Prospecting | CBO | US | May",
-          "sessions": 106
+          "sessions": 110
         },
         {
           "channel": "Organic Search",
@@ -12775,14 +12840,14 @@
           "sessions": 74
         },
         {
-          "channel": "Paid Social",
-          "campaign": "Barreletix+|+Prospecting+|+CBO+|+US+|+May",
+          "channel": "AI Assistant",
+          "campaign": "(ai-assistant)",
           "sessions": 71
         },
         {
-          "channel": "AI Assistant",
-          "campaign": "(ai-assistant)",
-          "sessions": 70
+          "channel": "Paid Social",
+          "campaign": "Barreletix+|+Prospecting+|+CBO+|+US+|+May",
+          "sessions": 71
         },
         {
           "channel": "Organic Shopping",
@@ -12807,7 +12872,7 @@
         {
           "channel": "Cross-network",
           "campaign": "(cross-network)",
-          "sessions": 45
+          "sessions": 48
         },
         {
           "channel": "Email",
@@ -12865,19 +12930,19 @@
           "sessions": 20
         },
         {
+          "channel": "Paid Social",
+          "campaign": "626760669203",
+          "sessions": 20
+        },
+        {
           "channel": "Email",
           "campaign": "welcome_01",
           "sessions": 19
         },
         {
-          "channel": "Email",
-          "campaign": "Barreletics. New colors are here. Buy 2, save 15%_201600106787",
-          "sessions": 17
-        },
-        {
           "channel": "Paid Other",
           "campaign": "BAR | Two-Pair Offer Test | US | Nov 2026",
-          "sessions": 17
+          "sessions": 18
         }
       ],
       "source": "ga4_runReport"
@@ -12890,7 +12955,7 @@
       "source": "campaign_status Shopify last-touch"
     },
     "verdict": "LIKELY",
-    "verdict_reason": "Retargeting pools (website / cart / video / IG engagers) are shared \u2014 not Prospecting-only. Audiences include: Zaki | CA | AddToCart | 30D | Oct 2026, Zaki | CA | Website Visitors | 30D | Oct 2026, BAR | CA | Instagram Engagers | 60D | Nov 2026, BAR | CA | Facebook Engagers | 60D | Nov 2026, CA - Purchase - 30D. Prospecting 30d reach 40,288, landing page views 2,936; other Meta campaigns reach 33,792 (~54% of Meta reach in the last 30 days). No audience rule names only Prospecting.",
+    "verdict_reason": "Retargeting pools (website / cart / video / IG engagers) are shared \u2014 not Prospecting-only. Audiences include: Zaki | CA | AddToCart | 30D | Oct 2026, Zaki | CA | Website Visitors | 30D | Oct 2026, BAR | CA | Instagram Engagers | 60D | Nov 2026, BAR | CA | Facebook Engagers | 60D | Nov 2026, CA - Purchase - 30D. Prospecting 30d reach 40,907, landing page views 2,996; other Meta campaigns reach 34,266 (~54% of Meta reach in the last 30 days). No audience rule names only Prospecting.",
     "sources": [
       "Meta Graph API v21.0 GET (campaigns, adsets, customaudiences, insights)",
       "GA4 Data API runReport (sessions by channel + campaign)"
